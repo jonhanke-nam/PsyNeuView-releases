@@ -7,6 +7,58 @@
         <language>en</language>
         <!-- New releases are prepended here by scripts/update-appcast.sh -->
         <item>
+            <title>Version 0.6.16-rc3</title>
+            <description><![CDATA[
+<p>This release carries PsyNeuView 0.6.18.</p>
+<p>The graph matches show_graph</p>
+<ul>
+<li>Node shapes and proportions are show_graph&#x27;s own: a node in a loop of arrows is a double circle, not an oval. CI checks every node of every reference model against show_graph.</li>
+<li>Lines are drawn as show_graph draws them: control projections are solid blue ending in a small box, the controller&#x27;s are purple, learning orange, ordinary arrows black, and lines are thinner. A control mechanism (such as LC) is blue.</li>
+<li>A node&#x27;s projection to itself is drawn as a loop, and you can click it.</li>
+<li>In &quot;Like show_graph&quot;, lines follow show_graph&#x27;s exact curves; in the automatic layout, lines no longer loop or wiggle.</li>
+<li>Two arrows between the same nodes are drawn apart, never on top of each other.</li>
+<li>show_graph&#x27;s own picture uses the same bright green (and purple and grey) as the canvas.</li>
+<li>Saved layouts never put one node on top of another; if one would, it is nudged apart slightly and you&#x27;re told.</li>
+</ul>
+<p>Which model is open</p>
+<ul>
+<li>The title shows the model&#x27;s name from the menu, with its file and where it came from (Reference, Library, Your file) on a second line. Click it for everything in full and a Copy path button.</li>
+<li>The same model has the same name everywhere, and two models never share a file name.</li>
+<li>If a model can&#x27;t be opened, a strip says &quot;Couldn&#x27;t open X … Still showing Y&quot;, with Try again.</li>
+<li>Every way of opening a model, and every edit, keeps the view you chose (flattened, nested or PyTorch). EGO&#x27;s PyTorch view lays out the same every time.</li>
+<li>Switching models always replaces what&#x27;s shown, even if a slow model was still loading.</li>
+</ul>
+<p>Panels and folds</p>
+<ul>
+<li>Every panel edge has one handle: drag it to resize, click its small arrow tab to collapse or restore. A collapsed panel keeps its tab, so nothing disappears. The code editor can now be collapsed too.</li>
+<li>Every row and section uses the same ▸ / ▾ arrow.</li>
+</ul>
+<p>Keyboard and accessibility</p>
+<ul>
+<li>Components can be picked, placed and given functions using only the keyboard.</li>
+<li>Dialogs take the keyboard focus when they open and give it back when they close.</li>
+<li>Text that was too faint to read comfortably is darker; tooltips name your own platform&#x27;s keys (Ctrl or ⌘).</li>
+<li>Screen readers hear the trial in progress, run errors and notices.</li>
+</ul>
+<p>Also</p>
+<ul>
+<li>A node dragged just after switching layouts stays where you put it.</li>
+<li>Edits from another program keep your view.</li>
+<li>Undo or Redo straight after typing never loses what you typed.</li>
+<li>Walkthroughs open in the view they were written for.</li>
+</ul>
+            ]]></description>
+            <pubDate>Mon, 30 Nov 2026 03:41:38 +0000</pubDate>
+            <sparkle:channel>candidates</sparkle:channel>
+            <sparkle:version>0.6.16rc3</sparkle:version>
+            <sparkle:shortVersionString>0.6.16-rc3</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <enclosure url="https://github.com/jonhanke-nam/PsyNeuView-releases/releases/download/v0.6.16-rc3/PsyNeuView-0.6.16-rc3.dmg"
+                       length="67993335"
+                       type="application/octet-stream"
+                       sparkle:edSignature="aHXPEqHB7HbBbboaYcm5qyF7vFtH446wm0QyzqWyeKey27lyk6qXJ4bcyP0uPzhYlbuTyhFbs3hctHXa8+WpDA==" />
+        </item>
+        <item>
             <title>Version 0.6.16-rc2</title>
             <description><![CDATA[
 <p>This release carries PsyNeuView 0.6.18.</p>
