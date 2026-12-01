@@ -7,6 +7,47 @@
         <language>en</language>
         <!-- New releases are prepended here by scripts/update-appcast.sh -->
         <item>
+            <title>Version 0.6.18-rc1</title>
+            <description><![CDATA[
+<p>This release carries PsyNeuView 0.6.20.</p>
+<p>For developers: try the experimental AI assistant</p>
+<ul>
+<li>PsyNeuView now includes an AI assistant. It lets a language model look at the open model and suggest changes, such as a parameter edit or a new node. Each suggestion shows up in a new Assistant tab, where you accept or reject it. The assistant never runs anything on its own: any Python it writes must be read and approved by you before it is opened, run or exported.</li>
+<li>It is off by default, and it has not yet had its outside security review. While it is on, what you let it read (the open model, and files in folders you choose) is sent to the language model&#x27;s service. Use it only with models and folders you are happy to share.</li>
+<li>To turn it on: open Settings ▸ Developer, tick &quot;AI assistant (experimental, not yet security-reviewed)&quot;, read the warning and press Turn on, then quit and reopen PsyNeuView. You then connect Claude (through Claude Desktop or Claude Code with your own subscription) in Settings ▸ AI assistant.</li>
+<li>While it is on, model runs are kept within limits on memory, processor time and processes. A run that could reach a file the assistant wrote, until you review it, goes to a fresh, single-use process in which the system restricts what it may read and write; it is a little slower. Every other run is not sandboxed, as before, and can write to PsyNeuView&#x27;s own files; for the strongest protection while testing, tick &quot;Sandbox every model run while the assistant is on (stricter)&quot; in Settings ▸ AI assistant (about 0.5 s more per run).</li>
+<li>Turning it off in Settings ▸ Developer takes effect at once.</li>
+<li>In the Mac app, the setup you paste into Claude names a small launcher the app keeps up to date, so it keeps working after app updates. The app writes it only while the assistant is on.</li>
+<li>How to try it, connect Claude and report a problem: https://github.com/jonhanke-nam/PsyNeuView/blob/devel/docs/ai-assistant/trying-it.md</li>
+</ul>
+<p>Line names never overlap</p>
+<ul>
+<li>With Line names on, no two names sit on top of each other, and no name covers a node. A name slides along its line to a free spot, sits just beside it, or, as a last resort, is shortened (hover to see the full name). The same goes for the scheduling conditions&#x27; badges.</li>
+</ul>
+<p>Lines go round nodes, not through them</p>
+<ul>
+<li>In Kalanthroff&#x27;s Layered view, two lines used to cross straight through a node, because the nodes are stacked very close together. Lines now find a way round a node even in a narrow gap.</li>
+</ul>
+<p>Opening a slow model</p>
+<ul>
+<li>Opening a model now allows 120 seconds instead of 30, which helps on a slow or busy computer. After 10 seconds the status bar says &quot;Still building the model&quot;, with a Cancel button that really stops it. If a model never finishes building, the message says which limit stopped it and how to raise it.</li>
+</ul>
+<p>Release robustness</p>
+<ul>
+<li>A brief network drop during an update or setup no longer makes it fail: the app tries again before asking you to.</li>
+</ul>
+            ]]></description>
+            <pubDate>Tue, 01 Dec 2026 06:22:08 +0000</pubDate>
+            <sparkle:channel>candidates</sparkle:channel>
+            <sparkle:version>0.6.18rc1</sparkle:version>
+            <sparkle:shortVersionString>0.6.18-rc1</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <enclosure url="https://github.com/jonhanke-nam/PsyNeuView-releases/releases/download/v0.6.18-rc1/PsyNeuView-0.6.18-rc1.dmg"
+                       length="68356286"
+                       type="application/octet-stream"
+                       sparkle:edSignature="Cz+A49xla+OVrAH8IHm8XKnxwlv792WKNDAhse7NpCE5CUH6jfvx+cG7RAy+TVuxS453AWXP86fxRFs85mVlBw==" />
+        </item>
+        <item>
             <title>Version 0.6.17</title>
             <description><![CDATA[
 <p>This release carries PsyNeuView 0.6.19.</p>
