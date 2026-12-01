@@ -7,6 +7,76 @@
         <language>en</language>
         <!-- New releases are prepended here by scripts/update-appcast.sh -->
         <item>
+            <title>Version 0.6.17</title>
+            <description><![CDATA[
+<p>This release carries PsyNeuView 0.6.19.</p>
+<p>The graph matches show_graph</p>
+<ul>
+<li>With learning shown, a projection that learns is drawn as show_graph draws it: a diamond between its sender and receiver, with the learning projection ending on it.</li>
+<li>A loop from a node to itself is placed on a side of the node that no other line comes near, so it never lies on another line.</li>
+<li>In &quot;Like show_graph&quot;, lines that show_graph itself draws on top of each other are gently nudged apart, so every arrow can be seen.</li>
+<li>The flattened view takes show_graph&#x27;s shapes and layouts from the model&#x27;s outermost composition, not from a composition nested inside it.</li>
+<li>Auto Layered lays out the same folds the same way, however you got there.</li>
+<li>Reading a model to draw it no longer changes the model (EGO&#x27;s EM kept gaining an extra connection each time).</li>
+<li>A new automatic check makes sure no change hides more of the graph than today.</li>
+</ul>
+<p>PsyNeuLink labels</p>
+<ul>
+<li>The Inspector shows a node&#x27;s PsyNeuLink input and output labels, grouped by port.</li>
+<li>Run and Learn accept a node&#x27;s labels in place of numbers: a port&#x27;s field suggests its labels and shows the value each one stands for. Anything that isn&#x27;t one of the port&#x27;s labels is flagged before running.</li>
+<li>The Inspector&#x27;s text for a port is now called its &quot;display name&quot;, so &quot;labels&quot; always means PsyNeuLink&#x27;s labels.</li>
+</ul>
+<p>Reliability</p>
+<ul>
+<li>A model edited twice within the same second runs the new code, not the old.</li>
+<li>PsyNeuView saves a model in one step, and the outside-edit watcher waits for a save to finish, so your own saves are never reported as outside edits.</li>
+<li>Opening a model that uses &quot;from psyneulink import *&quot; no longer looks like an outside edit to another window.</li>
+<li>When PsyNeuLink&#x27;s own code changes in a local checkout, each window reloads the model in the view it was showing.</li>
+</ul>
+<p>Accessibility</p>
+<ul>
+<li>Each trial card in the Run panel can be reached with Tab and opened with Enter or Space.</li>
+</ul>
+<p>New in rc2</p>
+<p>Faster</p>
+<ul>
+<li>A second run, and a switch back to a model you had open, reuse the model PsyNeuView already built instead of building it again.</li>
+<li>The first run after opening a model reuses the build the open made.</li>
+</ul>
+<p>PsyNeuLink labels: results and editing</p>
+<ul>
+<li>Run results show each value&#x27;s PsyNeuLink output label, in the trial cards, the table and the exports, and a run&#x27;s results can be exported as CSV.</li>
+<li>The Inspector can add, rename, change and remove a node&#x27;s PsyNeuLink labels; each edit is written into the model&#x27;s code.</li>
+</ul>
+<p>Dragging and layout</p>
+<ul>
+<li>A node dropped on another moves just clear as it lands, so the next open draws it where it was saved. No node you didn&#x27;t touch moves.</li>
+<li>When show_graph&#x27;s layout arrives late, the view fits to it, and a node you are dragging is not moved out from under you.</li>
+<li>Fit takes in everything drawn, so a loop from a node to itself is never cut off at the edge.</li>
+</ul>
+<p>Helper files next to a model</p>
+<ul>
+<li>A model&#x27;s own folder comes first when it imports a helper file, also when a run reuses an earlier build, so a model never picks up another model&#x27;s helpers.</li>
+</ul>
+<p>Element names</p>
+<ul>
+<li>The file that names the elements of a model&#x27;s values is now &lt;model&gt;.elements.yaml. An existing &lt;model&gt;.labels.yaml is still read, so nothing needs renaming.</li>
+</ul>
+<p>Reliability</p>
+<ul>
+<li>Fixed a rare crash in the results chart: a run whose log held a trial with no value no longer takes the page down.</li>
+</ul>
+            ]]></description>
+            <pubDate>Tue, 01 Dec 2026 02:26:11 +0000</pubDate>
+            <sparkle:version>0.6.17</sparkle:version>
+            <sparkle:shortVersionString>0.6.17</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <enclosure url="https://github.com/jonhanke-nam/PsyNeuView-releases/releases/download/v0.6.17/PsyNeuView-0.6.17.dmg"
+                       length="68084887"
+                       type="application/octet-stream"
+                       sparkle:edSignature="0ILVnaeBN1o+2W+Al60waNWETzDbIJttkvcDsp4wWuIcArG/tgOnDCbiOAje/epJ1w6dOfO0VX+9923+6ymbDg==" />
+        </item>
+        <item>
             <title>Version 0.6.17-rc2</title>
             <description><![CDATA[
 <p>This release carries PsyNeuView 0.6.19.</p>
