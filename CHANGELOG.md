@@ -9,6 +9,59 @@ message when a version is cut.
 
 Downloads for every version: https://github.com/jonhanke-nam/PsyNeuView-releases/releases
 
+## PsyNeuView 0.6.17
+
+_Released 2026-12-01 · [`v0.6.17`](https://github.com/jonhanke-nam/PsyNeuView-releases/releases/tag/v0.6.17)_
+
+This release carries PsyNeuView 0.6.19.
+
+The graph matches show_graph
+- With learning shown, a projection that learns is drawn as show_graph draws it: a diamond between its sender and receiver, with the learning projection ending on it.
+- A loop from a node to itself is placed on a side of the node that no other line comes near, so it never lies on another line.
+- In "Like show_graph", lines that show_graph itself draws on top of each other are gently nudged apart, so every arrow can be seen.
+- The flattened view takes show_graph's shapes and layouts from the model's outermost composition, not from a composition nested inside it.
+- Auto Layered lays out the same folds the same way, however you got there.
+- Reading a model to draw it no longer changes the model (EGO's EM kept gaining an extra connection each time).
+- A new automatic check makes sure no change hides more of the graph than today.
+
+PsyNeuLink labels
+- The Inspector shows a node's PsyNeuLink input and output labels, grouped by port.
+- Run and Learn accept a node's labels in place of numbers: a port's field suggests its labels and shows the value each one stands for. Anything that isn't one of the port's labels is flagged before running.
+- The Inspector's text for a port is now called its "display name", so "labels" always means PsyNeuLink's labels.
+
+Reliability
+- A model edited twice within the same second runs the new code, not the old.
+- PsyNeuView saves a model in one step, and the outside-edit watcher waits for a save to finish, so your own saves are never reported as outside edits.
+- Opening a model that uses "from psyneulink import *" no longer looks like an outside edit to another window.
+- When PsyNeuLink's own code changes in a local checkout, each window reloads the model in the view it was showing.
+
+Accessibility
+- Each trial card in the Run panel can be reached with Tab and opened with Enter or Space.
+
+New in rc2
+
+Faster
+- A second run, and a switch back to a model you had open, reuse the model PsyNeuView already built instead of building it again.
+- The first run after opening a model reuses the build the open made.
+
+PsyNeuLink labels: results and editing
+- Run results show each value's PsyNeuLink output label, in the trial cards, the table and the exports, and a run's results can be exported as CSV.
+- The Inspector can add, rename, change and remove a node's PsyNeuLink labels; each edit is written into the model's code.
+
+Dragging and layout
+- A node dropped on another moves just clear as it lands, so the next open draws it where it was saved. No node you didn't touch moves.
+- When show_graph's layout arrives late, the view fits to it, and a node you are dragging is not moved out from under you.
+- Fit takes in everything drawn, so a loop from a node to itself is never cut off at the edge.
+
+Helper files next to a model
+- A model's own folder comes first when it imports a helper file, also when a run reuses an earlier build, so a model never picks up another model's helpers.
+
+Element names
+- The file that names the elements of a model's values is now <model>.elements.yaml. An existing <model>.labels.yaml is still read, so nothing needs renaming.
+
+Reliability
+- Fixed a rare crash in the results chart: a run whose log held a trial with no value no longer takes the page down.
+
 ## PsyNeuView 0.6.14
 
 _Released 2026-11-23 · [`v0.6.14`](https://github.com/jonhanke-nam/PsyNeuView-releases/releases/tag/v0.6.14)_
