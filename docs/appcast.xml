@@ -7,6 +7,152 @@
         <language>en</language>
         <!-- New releases are prepended here by scripts/update-appcast.sh -->
         <item>
+            <title>Version 0.6.18-rc4</title>
+            <description><![CDATA[
+<p>This release carries PsyNeuView 0.6.23.</p>
+<p>New in rc4</p>
+<p>The graph keeps its room as panels change</p>
+<ul>
+<li>The graph now fits itself again when its space changes: a panel opens, closes or is resized, the window is resized, or a run&#x27;s trace bar arrives. Once you have zoomed or moved the view yourself, it is kept, and is only nudged if the change hid a part you could see.</li>
+<li>When you open, close, resize or move a panel, or resize the window, the fit that follows can be undone with ⌘Z (or the toolbar&#x27;s Undo button), and redone. Undo never skips one of your own model edits, and one ⌘Z after an edit always takes back the edit.</li>
+<li>A notice above the graph, such as Saved, no longer moves the graph, and never covers a node.</li>
+</ul>
+<p>The Inspector panel can sit on the right</p>
+<ul>
+<li>The panel with the Inspector, Run and Run State tabs can now sit on the right of the window instead of at the bottom. The graph then keeps the window&#x27;s full height, and the Run tab&#x27;s inputs and results stack in one column, which suits a wide screen and stepping through a run.</li>
+<li>Choose it in Settings ▸ Appearance ▸ Panels ▸ Inspector panel position, with the small dock button on the panel&#x27;s tab bar, or by dragging the empty part of the tab bar to the right or bottom edge. Each position remembers its own size. The bottom stays the default.</li>
+</ul>
+<p>Panels remember how you left them, and a way back to the start</p>
+<ul>
+<li>The Components panel now opens the way you left it, open or folded, like the other panels.</li>
+<li>Layout ▸ Reset panel layout (also a button in Settings ▸ Appearance ▸ Panels) puts every panel back as on a new install, including the Inspector panel at the bottom. A short notice says what was reset, with an Undo button.</li>
+</ul>
+<p>Tutorials</p>
+<ul>
+<li>A finished tutorial step now keeps its words up and waits for you to press Next, so you can read what your click revealed. To have steps move on by themselves as before, tick Settings ▸ Tutorials and Voice ▸ Move on by itself.</li>
+<li>Tutorials have a Back button. Back, or clicking a finished step&#x27;s dot, returns to that step, with the model put back as it was when the step began.</li>
+<li>A projection&#x27;s matrix now has one box in the Inspector, the one that edits the code. Before, it also showed a second box under the function, which couldn&#x27;t be edited, so a step that asked you to change the matrix could get stuck.</li>
+</ul>
+<p>With learning shown</p>
+<ul>
+<li>With Learning shown, no line runs through a learning diamond any more. In TD Learning, the line from Action Selection to Prediction Error used to cross the diamond in the Like show_graph layout.</li>
+</ul>
+<p>For developers using the assistant</p>
+<ul>
+<li>While the assistant is on, PsyNeuView checks its own safety code against the fingerprints it shipped with, when it starts and before every model run. If any of it has changed, model runs and turning the assistant on are refused until it is restored and PsyNeuView restarted.</li>
+<li>On a Mac, a model run outside the full sandbox can no longer change PsyNeuView&#x27;s own code, PsyNeuLink, Python&#x27;s packages or the review record.</li>
+</ul>
+<p>From rc3</p>
+<p>Nothing covers the model while it runs</p>
+<ul>
+<li>The trace bar no longer floats over the graph. It now sits at the top of the bottom panel (or at the foot of the graph when the panel is closed), so it never hides a node, and the panel grows to make room for it.</li>
+<li>Fit keeps the graph clear of the Legend and the zoom controls, so no node lands under them.</li>
+</ul>
+<p>The graph and show_graph agree on learning and the controller</p>
+<ul>
+<li>The graph and the show_graph tab now share one Learning choice and one Controller choice. Change either one and both views follow.</li>
+<li>Like show_graph, the graph now starts with a model&#x27;s learning parts hidden. A short notice above the graph says what is hidden, with a button to show it. Your layout keeps its places when you show or hide them.</li>
+</ul>
+<p>PsyNeuLink labels</p>
+<ul>
+<li>Run State shows a value&#x27;s label beside it, as the trial cards do, and shows the label each input was given in the Run tab.</li>
+<li>A label you are still typing is no longer marked as wrong. The field shows the labels it could become, and the Run tab says &quot;Finish typing the label to run.&quot; It is flagged only if you pause or leave the field, or if no label starts that way.</li>
+<li>The Inspector says &quot;first port&quot; instead of &quot;port 0 (shorthand)&quot;. In the Run tab, a node whose one input port has a name shows it too, for example &quot;color_input · COLOR&quot;, and the fields line up.</li>
+<li>The labels example (Stroop With Labels) is now in Open ▸ Demos, under a new Examples heading, wherever your models folder is. It opens as your own copy, like a demo.</li>
+</ul>
+<p>The Components panel</p>
+<ul>
+<li>The Components panel now opens and folds like the other panels. Its edge tab is always there, so the panel can no longer disappear. It remembers whether you left it folded.</li>
+</ul>
+<p>PsyNeuLink sources</p>
+<ul>
+<li>Downloading or updating PsyNeuLink&#x27;s source no longer fails on a Mac when two of its branch names differ only in capital letters.</li>
+</ul>
+<p>For developers using the assistant</p>
+<ul>
+<li>Stop now stops at once.</li>
+<li>A suggestion that can&#x27;t be applied says why, and has no Accept button.</li>
+<li>The assistant&#x27;s connection file is written only while the assistant is on, and if Claude can&#x27;t connect, the message says whether PsyNeuView isn&#x27;t running or the assistant is off.</li>
+<li>The stricter sandbox setting describes its speed in plain words.</li>
+</ul>
+<p>From rc2</p>
+<p>The model&#x27;s name in full, and clearer badges</p>
+<ul>
+<li>The model&#x27;s name now gets first claim on the toolbar&#x27;s space, so long names such as the reference models&#x27; authors and years show in full. Only on a narrow window does a name shorten, and then it keeps the part that says which model it is.</li>
+<li>The badges beside the name are short word chips, one beside each line of the title, instead of squeezing it.</li>
+<li>The orange FREE-FORM tag is gone. The badge now says &quot;Python script · not standard format&quot; (or &quot;Standard format&quot;); click it to see what that means and to convert the model, which asks first. The model card shows the same Format line.</li>
+<li>The &quot;Updated to ...&quot; notice moves to the bar under the toolbar while a model is open.</li>
+</ul>
+<p>A clear gap between lines and nodes</p>
+<ul>
+<li>Lines now keep a clear gap from nodes they don&#x27;t connect, so a line never seems to touch a node it has nothing to do with. In Cohen &amp; Huston&#x27;s horse race, for example, the long lines no longer graze the input nodes.</li>
+<li>You can set the size of the gap in Settings ▸ Appearance ▸ Lines between nodes ▸ Gap between lines and other nodes (0 to 24, 8 by default).</li>
+</ul>
+<p>Panel tabs</p>
+<ul>
+<li>The tabs that open and close the code editor, the bottom panel and the Components panel now sit at the middle of the panel&#x27;s edge, hanging just outside it. The panels themselves are the same size as before.</li>
+</ul>
+<p>When a reference model&#x27;s layout has been updated</p>
+<ul>
+<li>If you saved your own layout for a reference model and PsyNeuView has since shipped a newer one, opening the model now says so, with &quot;Use the updated layout&quot; and &quot;Keep mine&quot;. Nothing changes until you choose, and if you take the new one, yours is kept as a named layout you can switch back to.</li>
+</ul>
+<p>&quot;Nested&quot;, not &quot;Flatten&quot;</p>
+<ul>
+<li>The view menu&#x27;s &quot;Flatten (all compositions)&quot; is now called &quot;Nested (all compositions)&quot;, the word PsyNeuLink&#x27;s own developers use. It does the same thing, and your saved settings are unchanged.</li>
+</ul>
+<p>show_graph tab</p>
+<ul>
+<li>Fit now fits PsyNeuLink&#x27;s show_graph picture to the panel and centres it, and resizing the panel or the window fits it again. 100% shows it at actual size, and the zoom readout gives the real percentage.</li>
+</ul>
+<p>An example that uses PsyNeuLink labels</p>
+<ul>
+<li>A small Stroop example shows PsyNeuLink labels at work, with a page explaining how it works.</li>
+<li>Element names no longer disappear after you edit a label in the Inspector.</li>
+<li>A model&#x27;s own run inputs written with labels are offered in the Run tab&#x27;s From menu, and are shown as labels.</li>
+</ul>
+<p>For developers using the assistant</p>
+<ul>
+<li>The assistant&#x27;s log says which worker ran each task, and PsyNeuView now tells Claude its version when they connect.</li>
+</ul>
+<p>From rc1</p>
+<p>For developers: try the experimental AI assistant</p>
+<ul>
+<li>PsyNeuView now includes an AI assistant. It lets a language model look at the open model and suggest changes, such as a parameter edit or a new node. Each suggestion shows up in a new Assistant tab, where you accept or reject it. The assistant never runs anything on its own: any Python it writes must be read and approved by you before it is opened, run or exported.</li>
+<li>It is off by default, and it has not yet had its outside security review. While it is on, what you let it read (the open model, and files in folders you choose) is sent to the language model&#x27;s service. Use it only with models and folders you are happy to share.</li>
+<li>To turn it on: open Settings ▸ Developer, tick &quot;AI assistant (experimental, not yet security-reviewed)&quot;, read the warning and press Turn on, then quit and reopen PsyNeuView. You then connect Claude (through Claude Desktop or Claude Code with your own subscription) in Settings ▸ AI assistant.</li>
+<li>While it is on, model runs are kept within limits on memory, processor time and processes. A run that could reach a file the assistant wrote, until you review it, goes to a fresh, single-use process in which the system restricts what it may read and write; it is a little slower. Every other run is not sandboxed, as before, and can write to PsyNeuView&#x27;s own files; for the strongest protection while testing, tick &quot;Sandbox every model run while the assistant is on (stricter)&quot; in Settings ▸ AI assistant (about 0.5 s more per run).</li>
+<li>Turning it off in Settings ▸ Developer takes effect at once.</li>
+<li>In the Mac app, the setup you paste into Claude names a small launcher the app keeps up to date, so it keeps working after app updates. The app writes it only while the assistant is on.</li>
+<li>How to try it, connect Claude and report a problem: https://github.com/jonhanke-nam/PsyNeuView/blob/devel/docs/ai-assistant/trying-it.md</li>
+</ul>
+<p>Line names never overlap</p>
+<ul>
+<li>With Line names on, no two names sit on top of each other, and no name covers a node. A name slides along its line to a free spot, sits just beside it, or, as a last resort, is shortened (hover to see the full name). The same goes for the scheduling conditions&#x27; badges.</li>
+</ul>
+<p>Lines go round nodes, not through them</p>
+<ul>
+<li>In Kalanthroff&#x27;s Layered view, two lines used to cross straight through a node, because the nodes are stacked very close together. Lines now find a way round a node even in a narrow gap.</li>
+</ul>
+<p>Opening a slow model</p>
+<ul>
+<li>Opening a model now allows 120 seconds instead of 30, which helps on a slow or busy computer. After 10 seconds the status bar says &quot;Still building the model&quot;, with a Cancel button that really stops it. If a model never finishes building, the message says which limit stopped it and how to raise it.</li>
+</ul>
+<p>Release robustness</p>
+<ul>
+<li>A brief network drop during an update or setup no longer makes it fail: the app tries again before asking you to.</li>
+</ul>
+            ]]></description>
+            <pubDate>Tue, 08 Dec 2026 12:48:38 +0000</pubDate>
+            <sparkle:channel>candidates</sparkle:channel>
+            <sparkle:version>0.6.18rc4</sparkle:version>
+            <sparkle:shortVersionString>0.6.18-rc4</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <enclosure url="https://github.com/jonhanke-nam/PsyNeuView-releases/releases/download/v0.6.18-rc4/PsyNeuView-0.6.18-rc4.dmg"
+                       length="68415745"
+                       type="application/octet-stream"
+                       sparkle:edSignature="odmoZmorz79hOqnkhw2bxlSnGdPuvZ7qjgZ3ibI99gh6uKkhsuHXG2cC+WCbz2C0GAp0Up+yJCvBCm6qIqAfBA==" />
+        </item>
+        <item>
             <title>Version 0.6.18-rc3</title>
             <description><![CDATA[
 <p>This release carries PsyNeuView 0.6.22.</p>
