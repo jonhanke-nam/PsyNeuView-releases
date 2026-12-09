@@ -9,6 +9,50 @@ message when a version is cut.
 
 Downloads for every version: https://github.com/jonhanke-nam/PsyNeuView-releases/releases
 
+## PsyNeuView 0.6.19
+
+_Released 2026-12-09 · [`v0.6.19`](https://github.com/jonhanke-nam/PsyNeuView-releases/releases/tag/v0.6.19)_
+
+This release carries PsyNeuView 0.6.26.
+
+Building a model from the graph
+- Add learning: select a pathway, right-click and choose Add learning to this pathway…. Only the kinds of learning that fit are offered (backpropagation, reinforcement, TD). PsyNeuView writes PsyNeuLink's own call into your code, and the Learn tab can train straight away.
+- Add a controller: right-click a composition and choose Add a controller to this composition…. A dialog asks, in plain words, what it watches, what it changes, what it aims for and how it searches, then writes PsyNeuLink's own code. Run shows the value it chose on each trial.
+- Add a port: right-click a mechanism ▸ Add port, or + Add port… in the Inspector.
+- Each of these is one step to Undo, and if PsyNeuLink can't build the result, nothing changes and you see why.
+
+Trial sets and learned weights
+- The Run and Learn tabs always show a Trial set selector. Make, save, copy, rename and delete trial sets in your code; import trials from CSV, YAML or JSON (with a preview); export a set.
+- Learned weights carry on, as in PsyNeuLink: a Run after a Learn uses them, and a second Learn continues from them. The tabs say which weights are in use. Save trained weights keeps them beside the model, and opening it offers to use them.
+
+Nothing left out of date
+- Results know what they were computed from. Change the inputs, trial set, settings or code after a Run or Learn, and the results, charts, Run State, the trace bar and the values on the graph stay, dimmed, with a note and a Run again button. Undo and they are current again.
+
+The Components panel
+- Nothing in it breaks a model. It uses PsyNeuLink's own class names and groups; clicking a projection lets you click its sender, then its receiver (the order is a setting); parts PsyNeuLink usually builds for you are under Show advanced components; read-only models offer Save a copy….
+- The icon strip has clearer tooltips, an optional label under each icon, and a base tag that never gets cut off.
+
+The graph
+- Lines follow one set of goals: nothing hidden, then show_graph's own course, then the least overlap, the shortest lines and the fewest bends. Self-loops travel downward (a setting). Line ends on a node never meet at one point.
+- The Legend opens where its button is, stays on screen, and can be dragged to any corner.
+- Composition buttons are larger, with a size setting, and stay clickable when zoomed out; double-click or Enter expands a collapsed composition.
+- Input and output outlines are 1 px thinner; PsyNeuLink labels show on the value pills.
+
+Errors, recovery and a steadier page
+- A model error keeps its full traceback under Show details, with Copy; the diagnostics report includes recent errors.
+- After an error the model engine recovers by itself; Help ▸ Restart model engine is there as a last resort. Renaming a mechanism in the code no longer breaks later builds.
+- Saving, and errors while you type, no longer move anything on the page.
+
+Comfort and control
+- Reduced motion is respected everywhere (Settings ▸ Appearance ▸ Motion).
+- Settings ▸ Appearance ▸ Pointer ▸ System arrow and hand uses your Mac's own pointers over the graph.
+- Settings ▸ General ▸ GitHub ▸ Connect to GitHub can stop everything PsyNeuView sends to GitHub.
+- Open from path… uses the system file picker.
+- Interface text is in US English by default; UK spelling is a setting. PsyNeuLink's names and your code never change.
+
+For developers: the experimental AI assistant
+- When it can't take a message, it says why in plain words (for example, that no API key is set), with a button to the right setting.
+
 ## PsyNeuView 0.6.18
 
 _Released 2026-12-08 · [`v0.6.18`](https://github.com/jonhanke-nam/PsyNeuView-releases/releases/tag/v0.6.18)_
