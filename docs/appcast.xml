@@ -7,6 +7,49 @@
         <language>en</language>
         <!-- New releases are prepended here by scripts/update-appcast.sh -->
         <item>
+            <title>Version 0.6.19-rc1</title>
+            <description><![CDATA[
+<p>This release carries PsyNeuView 0.6.24.</p>
+<p>The graph&#x27;s lines</p>
+<ul>
+<li>Every layout chooses its lines by the same goals, in order: nothing hidden, then (in Like show_graph) following show_graph&#x27;s own course, then the least overlap, the shortest lines and the fewest bends.</li>
+<li>Self-loops now travel downward: each leaves its node at its higher end and comes back at its lower end. To have them go upward, use Settings ▸ Appearance ▸ Lines ▸ Self-loop direction.</li>
+<li>Where several lines meet a node, their ends are kept apart instead of meeting at one point.</li>
+<li>The horse race model now opens with every line at rest; one line no longer starts in the blue it shows when the pointer is over it.</li>
+<li>The red and green outlines on input and output nodes are 1 px thinner. Node sizes and positions are unchanged.</li>
+</ul>
+<p>The Legend</p>
+<ul>
+<li>The Legend opens where its button is, and stays wholly on screen when the graph&#x27;s space changes size.</li>
+<li>Drag it by its title to move it; it settles in the nearest corner and stays there next time.</li>
+<li>Choose the corner it starts in with Settings ▸ Appearance ▸ Canvas controls ▸ Legend starts in. Layout ▸ Reset panel layout puts it back there.</li>
+</ul>
+<p>Compositions on the graph</p>
+<ul>
+<li>The buttons on a composition (Enter, Inset and Collapse on an open one, Expand on a collapsed one) are larger, and easier to hit when you have zoomed out.</li>
+<li>Choose Small, Medium (the default) or Large in Settings ▸ Appearance ▸ Canvas controls ▸ Composition button size. No size moves anything or changes a node&#x27;s size.</li>
+</ul>
+<p>PsyNeuLink labels</p>
+<ul>
+<li>After a run, the value pills on the graph show a port&#x27;s PsyNeuLink label beside its numbers, as the trial cards and Run State already do.</li>
+<li>The Stroop With Labels example no longer shows a warning when it opens.</li>
+</ul>
+<p>For developers: the experimental AI assistant</p>
+<ul>
+<li>When the assistant can&#x27;t take a message, it now says why in plain words, instead of a code such as &quot;HTTP 400&quot;. With no API key set, it says so and offers a button that opens Settings ▸ AI assistant.</li>
+</ul>
+            ]]></description>
+            <pubDate>Wed, 09 Dec 2026 04:51:38 +0000</pubDate>
+            <sparkle:channel>candidates</sparkle:channel>
+            <sparkle:version>0.6.19rc1</sparkle:version>
+            <sparkle:shortVersionString>0.6.19-rc1</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <enclosure url="https://github.com/jonhanke-nam/PsyNeuView-releases/releases/download/v0.6.19-rc1/PsyNeuView-0.6.19-rc1.dmg"
+                       length="68414560"
+                       type="application/octet-stream"
+                       sparkle:edSignature="4+jOE/GIKimWqllmPcn4W4810fSdWL5Q535RufyHgHX8yKLRQbFyNAf98t4onUqkoPMMzZTkA3vTABC/lq4dBA==" />
+        </item>
+        <item>
             <title>Version 0.6.18</title>
             <description><![CDATA[
 <p>This release carries PsyNeuView 0.6.23.</p>
