@@ -7,6 +7,101 @@
         <language>en</language>
         <!-- New releases are prepended here by scripts/update-appcast.sh -->
         <item>
+            <title>Version 0.6.19-rc2</title>
+            <description><![CDATA[
+<p>This release carries PsyNeuView 0.6.26.</p>
+<p>New in rc3</p>
+<p>Add a controller</p>
+<ul>
+<li>Right-click a composition (its frame, or the canvas for the composition the graph shows) and choose Add a controller to this composition…. A dialog asks, in plain words, what the controller watches, what it changes (values to try, or a range), what it aims for and how it searches, then writes PsyNeuLink&#x27;s own code for it. The graph draws the controller, and Run shows the value it chose on each trial. One Undo takes it out.</li>
+<li>When a composition has a controller, the same menus offer Edit controller… and Remove controller. The Inspector has a new Controller section too.</li>
+</ul>
+<p>Add learning</p>
+<ul>
+<li>Select a pathway on the graph, right-click and choose Add learning to this pathway…. Pick backpropagation, reinforcement or TD learning (only the kinds that fit are offered) and an optional learning rate. PsyNeuView writes PsyNeuLink&#x27;s own call, and the Learn tab can train the model straight away. One Undo takes it out.</li>
+<li>A single recurrent mechanism offers Add learning to this node…. Nodes that learn offer Remove learning from this pathway.</li>
+<li>The Inspector has a Learning section, and the Learn tab offers Add learning to a pathway… when there is nothing to train.</li>
+</ul>
+<p>The Components panel: nothing in it breaks a model</p>
+<ul>
+<li>Clicking a projection picks it up; then click its two ends. Choose the order in Settings ▸ General ▸ Editing the graph ▸ Connecting with a projection: sender then receiver (the default), receiver then sender, or either order. Each step says which node to click, and a connection PsyNeuLink refuses says why.</li>
+<li>Every mechanism and composition in the panel now adds a working node. One that this PsyNeuLink can&#x27;t make is hidden, with the reason.</li>
+<li>Parts PsyNeuLink usually builds for you (learning mechanisms, controllers) are hidden unless you turn on Settings ▸ Appearance ▸ Components panel ▸ Show advanced components.</li>
+<li>Ports and the retired Angle are no longer in the panel.</li>
+<li>On a read-only model, the panel&#x27;s add actions are greyed out, with a Save a copy… button.</li>
+</ul>
+<p>From rc2</p>
+<p>Errors and recovery</p>
+<ul>
+<li>A model error now keeps its full traceback. The message stays short; Show details reveals the traceback, each step marked as PsyNeuView, PsyNeuLink, your model, Python or a library, with a Copy button. The diagnostics report includes the recent errors with their tracebacks.</li>
+<li>After a model error, the model engine recovers by itself: a later open, even of another model, no longer fails until the server is restarted. As a last resort, Help ▸ Restart model engine (also beside Copy under an error&#x27;s details) starts it afresh.</li>
+<li>Renaming a mechanism in the code no longer breaks every later build, and settings saved under the old name follow it to the new one.</li>
+</ul>
+<p>A steadier page</p>
+<ul>
+<li>Errors that come and go while you type no longer move the editor: the error banner lies over the editor&#x27;s foot instead of pushing the text down.</li>
+<li>Saving moves nothing on the page; the editor&#x27;s unsaved mark keeps its place.</li>
+<li>The model summary line under the toolbar opens and closes from the same arrow, in the same place, and the file-watch status beside it no longer moves.</li>
+</ul>
+<p>Motion and the pointer</p>
+<ul>
+<li>PsyNeuView respects reduced motion everywhere. It follows your Mac&#x27;s setting by default; Settings ▸ Appearance ▸ Motion ▸ Reduce motion can turn it on or off for the app.</li>
+<li>Settings ▸ Appearance ▸ Pointer has a new choice, System arrow and hand: the graph uses your Mac&#x27;s own pointers.</li>
+</ul>
+<p>Compositions on the graph</p>
+<ul>
+<li>Expand on a collapsed composition stays large enough to click when you have zoomed out, and double-click or Enter opens a collapsed composition too.</li>
+</ul>
+<p>The Components panel</p>
+<ul>
+<li>Several fixes: the base tag, the menu showing over its tab, an honest Recently Used list and tooltips, names and click areas, and the ontology tree.</li>
+</ul>
+<p>Opening files and GitHub</p>
+<ul>
+<li>Open from path… uses the system file picker (in a browser, through a new Browse… button).</li>
+<li>A new switch, Settings ▸ General ▸ GitHub ▸ Connect to GitHub, stops everything PsyNeuView sends to GitHub. It is on by default; with it off, each feature that needs GitHub says so.</li>
+</ul>
+<p>From rc1</p>
+<p>The graph&#x27;s lines</p>
+<ul>
+<li>Every layout chooses its lines by the same goals, in order: nothing hidden, then (in Like show_graph) following show_graph&#x27;s own course, then the least overlap, the shortest lines and the fewest bends.</li>
+<li>Self-loops now travel downward: each leaves its node at its higher end and comes back at its lower end. To have them go upward, use Settings ▸ Appearance ▸ Lines ▸ Self-loop direction.</li>
+<li>Where several lines meet a node, their ends are kept apart instead of meeting at one point.</li>
+<li>The horse race model now opens with every line at rest; one line no longer starts in the blue it shows when the pointer is over it.</li>
+<li>The red and green outlines on input and output nodes are 1 px thinner. Node sizes and positions are unchanged.</li>
+</ul>
+<p>The Legend</p>
+<ul>
+<li>The Legend opens where its button is, and stays wholly on screen when the graph&#x27;s space changes size.</li>
+<li>Drag it by its title to move it; it settles in the nearest corner and stays there next time.</li>
+<li>Choose the corner it starts in with Settings ▸ Appearance ▸ Canvas controls ▸ Legend starts in. Layout ▸ Reset panel layout puts it back there.</li>
+</ul>
+<p>Compositions on the graph</p>
+<ul>
+<li>The buttons on a composition (Enter, Inset and Collapse on an open one, Expand on a collapsed one) are larger, and easier to hit when you have zoomed out.</li>
+<li>Choose Small, Medium (the default) or Large in Settings ▸ Appearance ▸ Canvas controls ▸ Composition button size. No size moves anything or changes a node&#x27;s size.</li>
+</ul>
+<p>PsyNeuLink labels</p>
+<ul>
+<li>After a run, the value pills on the graph show a port&#x27;s PsyNeuLink label beside its numbers, as the trial cards and Run State already do.</li>
+<li>The Stroop With Labels example no longer shows a warning when it opens.</li>
+</ul>
+<p>For developers: the experimental AI assistant</p>
+<ul>
+<li>When the assistant can&#x27;t take a message, it now says why in plain words, instead of a code such as &quot;HTTP 400&quot;. With no API key set, it says so and offers a button that opens Settings ▸ AI assistant.</li>
+</ul>
+            ]]></description>
+            <pubDate>Wed, 09 Dec 2026 15:46:43 +0000</pubDate>
+            <sparkle:channel>candidates</sparkle:channel>
+            <sparkle:version>0.6.19rc2</sparkle:version>
+            <sparkle:shortVersionString>0.6.19-rc2</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <enclosure url="https://github.com/jonhanke-nam/PsyNeuView-releases/releases/download/v0.6.19-rc2/PsyNeuView-0.6.19-rc2.dmg"
+                       length="68442840"
+                       type="application/octet-stream"
+                       sparkle:edSignature="Rcgh8yQywYqq/cQGrMx9xp0VK7AciuH3SuvWbwr6zTKLLO9/PSkr3REoOQJJxPAGmivVOAYojrciLxEbbTf0DQ==" />
+        </item>
+        <item>
             <title>Version 0.6.19-rc1</title>
             <description><![CDATA[
 <p>This release carries PsyNeuView 0.6.24.</p>
