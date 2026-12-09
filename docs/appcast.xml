@@ -7,6 +7,66 @@
         <language>en</language>
         <!-- New releases are prepended here by scripts/update-appcast.sh -->
         <item>
+            <title>Version 0.6.19</title>
+            <description><![CDATA[
+<p>This release carries PsyNeuView 0.6.26.</p>
+<p>Building a model from the graph</p>
+<ul>
+<li>Add learning: select a pathway, right-click and choose Add learning to this pathway…. Only the kinds of learning that fit are offered (backpropagation, reinforcement, TD). PsyNeuView writes PsyNeuLink&#x27;s own call into your code, and the Learn tab can train straight away.</li>
+<li>Add a controller: right-click a composition and choose Add a controller to this composition…. A dialog asks, in plain words, what it watches, what it changes, what it aims for and how it searches, then writes PsyNeuLink&#x27;s own code. Run shows the value it chose on each trial.</li>
+<li>Add a port: right-click a mechanism ▸ Add port, or + Add port… in the Inspector.</li>
+<li>Each of these is one step to Undo, and if PsyNeuLink can&#x27;t build the result, nothing changes and you see why.</li>
+</ul>
+<p>Trial sets and learned weights</p>
+<ul>
+<li>The Run and Learn tabs always show a Trial set selector. Make, save, copy, rename and delete trial sets in your code; import trials from CSV, YAML or JSON (with a preview); export a set.</li>
+<li>Learned weights carry on, as in PsyNeuLink: a Run after a Learn uses them, and a second Learn continues from them. The tabs say which weights are in use. Save trained weights keeps them beside the model, and opening it offers to use them.</li>
+</ul>
+<p>Nothing left out of date</p>
+<ul>
+<li>Results know what they were computed from. Change the inputs, trial set, settings or code after a Run or Learn, and the results, charts, Run State, the trace bar and the values on the graph stay, dimmed, with a note and a Run again button. Undo and they are current again.</li>
+</ul>
+<p>The Components panel</p>
+<ul>
+<li>Nothing in it breaks a model. It uses PsyNeuLink&#x27;s own class names and groups; clicking a projection lets you click its sender, then its receiver (the order is a setting); parts PsyNeuLink usually builds for you are under Show advanced components; read-only models offer Save a copy….</li>
+<li>The icon strip has clearer tooltips, an optional label under each icon, and a base tag that never gets cut off.</li>
+</ul>
+<p>The graph</p>
+<ul>
+<li>Lines follow one set of goals: nothing hidden, then show_graph&#x27;s own course, then the least overlap, the shortest lines and the fewest bends. Self-loops travel downward (a setting). Line ends on a node never meet at one point.</li>
+<li>The Legend opens where its button is, stays on screen, and can be dragged to any corner.</li>
+<li>Composition buttons are larger, with a size setting, and stay clickable when zoomed out; double-click or Enter expands a collapsed composition.</li>
+<li>Input and output outlines are 1 px thinner; PsyNeuLink labels show on the value pills.</li>
+</ul>
+<p>Errors, recovery and a steadier page</p>
+<ul>
+<li>A model error keeps its full traceback under Show details, with Copy; the diagnostics report includes recent errors.</li>
+<li>After an error the model engine recovers by itself; Help ▸ Restart model engine is there as a last resort. Renaming a mechanism in the code no longer breaks later builds.</li>
+<li>Saving, and errors while you type, no longer move anything on the page.</li>
+</ul>
+<p>Comfort and control</p>
+<ul>
+<li>Reduced motion is respected everywhere (Settings ▸ Appearance ▸ Motion).</li>
+<li>Settings ▸ Appearance ▸ Pointer ▸ System arrow and hand uses your Mac&#x27;s own pointers over the graph.</li>
+<li>Settings ▸ General ▸ GitHub ▸ Connect to GitHub can stop everything PsyNeuView sends to GitHub.</li>
+<li>Open from path… uses the system file picker.</li>
+<li>Interface text is in US English by default; UK spelling is a setting. PsyNeuLink&#x27;s names and your code never change.</li>
+</ul>
+<p>For developers: the experimental AI assistant</p>
+<ul>
+<li>When it can&#x27;t take a message, it says why in plain words (for example, that no API key is set), with a button to the right setting.</li>
+</ul>
+            ]]></description>
+            <pubDate>Wed, 09 Dec 2026 20:48:14 +0000</pubDate>
+            <sparkle:version>0.6.19</sparkle:version>
+            <sparkle:shortVersionString>0.6.19</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <enclosure url="https://github.com/jonhanke-nam/PsyNeuView-releases/releases/download/v0.6.19/PsyNeuView-0.6.19.dmg"
+                       length="68584018"
+                       type="application/octet-stream"
+                       sparkle:edSignature="AdHIU+73NlU7QLxccI9cGOkfWBtbidjZNYkv9NJXeo8UAM3rPaLTVCjNJaWv3roBVk5GWKjNK1SnbyE+nmiJCg==" />
+        </item>
+        <item>
             <title>Version 0.6.19-rc3</title>
             <description><![CDATA[
 <p>This release carries PsyNeuView 0.6.26.</p>
