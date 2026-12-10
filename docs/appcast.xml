@@ -7,6 +7,73 @@
         <language>en</language>
         <!-- New releases are prepended here by scripts/update-appcast.sh -->
         <item>
+            <title>Version 0.6.20-rc2</title>
+            <description><![CDATA[
+<p>This release carries PsyNeuView 0.6.27.</p>
+<p>New in rc2</p>
+<p>A new model starts blank</p>
+<ul>
+<li>Open ▸ New Model opens to an empty model: one composition and nothing else. The canvas says how to add the first component, with a button that opens the Components panel. Run, Learn, Scheduler and show_graph say to add a node first, instead of showing an error.</li>
+<li>The name box comes filled in with new_model_1 (or the next number not already used in the folder), so Enter takes it. It checks the name as you type and says why one won&#x27;t work, for example if a model of that name is already in the folder.</li>
+<li>To start from a two-node pathway (input_node to output_node) as before, choose Simple pathway under Start from.</li>
+<li>The mini Stroop lesson in the PsyNeuLink Tutorials now builds its model from a blank start: you place and name colors, response and words, join them, and arrange them with the inputs below the response.</li>
+</ul>
+<p>The Components panel</p>
+<ul>
+<li>Each icon in the icon strip opens the same folding tree as the open panel, starting at its category. Every group is a fold you open with ▸, and a group that holds just one group shows as one row, for example Modulatory › Control. Folds stay as you left them.</li>
+<li>At every level, the components come first and the groups below them.</li>
+<li>The keyboard works in the menus: Up and Down move, Right opens a fold, Left closes it, and Enter picks.</li>
+<li>Recent is a setting, off by default: Settings ▸ Appearance ▸ Components panel ▸ Show recently used components. When it&#x27;s on, Recent means can be the last few used (3 unless you change it), those used in the last hour (or the time you choose), or those used this session, and Clear recent components empties the list.</li>
+<li>The Mechanisms icon and ProcessingMechanism&#x27;s icon are now an oval, the shape a mechanism has on the graph.</li>
+<li>LeabraMechanism, which PsyNeuLink has deprecated, is no longer in the panel. Models that already use it still open and run.</li>
+</ul>
+<p>From rc1</p>
+<p>Placing components</p>
+<ul>
+<li>A component you pick up stays picked up: each click on the graph places another, until you press Esc or Done. Each one is its own Undo. To place one at a time instead, choose Settings ▸ General ▸ Editing the graph ▸ After placing a component ▸ Place once.</li>
+<li>You can see when you&#x27;re placing: the icon strip shows the picked component with a +∞ badge, a faint outline of the node follows the pointer, and a hint bar along the graph has a Done button.</li>
+<li>Typing a letter in an icon strip menu searches.</li>
+<li>Placing components quickly, one click after another, writes each one into your code once, under its own name.</li>
+</ul>
+<p>The Inspector</p>
+<ul>
+<li>A node&#x27;s name at the top of the Inspector is a field: click it, type and press Enter. It says as you type why a name won&#x27;t work. For a node whose name in the code and display name are the same, as for every node you place, renaming changes it everywhere your code uses it.</li>
+<li>A Size field at the top of Ports sets how many units each input has (for example 3, or [3, 2] for two inputs), written into your code as input_shapes.</li>
+<li>Each is one step to Undo.</li>
+</ul>
+<p>The graph</p>
+<ul>
+<li>In the Like show_graph layout, a line between two nodes stacked one above the other is drawn straight, from the center of one to the center of the other, instead of slightly off center and bent.</li>
+</ul>
+<p>Running and training</p>
+<ul>
+<li>A run that never finishes can be stopped: press Stop in the Run tab, or ⌘. (Ctrl+. elsewhere). The trials that finished before it are kept and shown.</li>
+<li>A run has a time limit, two minutes unless you change it in Settings ▸ General ▸ Running models ▸ Stop a run after. When it ends a run, the Run tab says which trial was running and the likely reason, for example that every input on that trial is zero.</li>
+<li>A stopped or stuck run never leaves the model engine stuck: the next Run works straight away.</li>
+<li>+ Add trial copies the last trial instead of adding one of zeros.</li>
+<li>A Learn whose loss becomes infinite or stops being a number now finishes and says so: &quot;Training diverged at epoch N … Try a smaller learning rate.&quot;, with the chart up to that epoch. Before, the Learn tab waited forever.</li>
+</ul>
+<p>Tooltips</p>
+<ul>
+<li>Every tooltip is the app&#x27;s own: it never gets cut off at the edge of the window, it shows when you reach a control with the keyboard as well as on hover, after the same short pause everywhere, and it respects Reduce motion.</li>
+<li>Every node&#x27;s tooltip says its name and its PsyNeuLink type.</li>
+</ul>
+<p>A model engine crash is never silent</p>
+<ul>
+<li>If the model engine crashes while opening or running a model, PsyNeuView restarts it and says so in plain words, so you can try again. Report a Problem includes the crash in its diagnostics.</li>
+</ul>
+            ]]></description>
+            <pubDate>Thu, 10 Dec 2026 04:24:25 +0000</pubDate>
+            <sparkle:channel>candidates</sparkle:channel>
+            <sparkle:version>0.6.20rc2</sparkle:version>
+            <sparkle:shortVersionString>0.6.20-rc2</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <enclosure url="https://github.com/jonhanke-nam/PsyNeuView-releases/releases/download/v0.6.20-rc2/PsyNeuView-0.6.20-rc2.dmg"
+                       length="68804127"
+                       type="application/octet-stream"
+                       sparkle:edSignature="Pt6iAmz2zOH71U9a81ijeeEviDNOX1Dwm8L5yB+pY0ZP1jZRC9cPKWYWvZByRoOcYZDWFQzP8PSeIVstG2RtAQ==" />
+        </item>
+        <item>
             <title>Version 0.6.20-rc1</title>
             <description><![CDATA[
 <p>This release carries PsyNeuView 0.6.27.</p>
