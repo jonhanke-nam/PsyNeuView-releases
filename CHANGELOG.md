@@ -9,6 +9,52 @@ message when a version is cut.
 
 Downloads for every version: https://github.com/jonhanke-nam/PsyNeuView-releases/releases
 
+## PsyNeuView 0.6.20
+
+_Released 2026-12-11 · [`v0.6.20`](https://github.com/jonhanke-nam/PsyNeuView-releases/releases/tag/v0.6.20)_
+
+This release carries PsyNeuView 0.6.27.
+
+A menu bar
+- The toolbar reads like an app's menu bar: File, Edit, View, Tutorials and Help. Undo, Redo and Save are still one click on the row.
+- File: New Model, Open from path, the model catalogs, Open Recent, Import (a model or project, MDF, or a GitHub repo), Save, Save a copy as, and Lock this model.
+- Edit: Undo, Redo, History and Add component. View (the old Layout menu): the panels, the standard layouts, Reset panel layout, fitting the graph, Tidy inputs and outputs, and Model diagnostics.
+- Once one menu is open, pointing at another opens it; the arrow keys move through menus and submenus, and each row shows its shortcut.
+
+A new model starts blank
+- File ▸ New Model opens to an empty model: one composition, with a hint and a button that opens the Components panel. Run, Learn, Scheduler and show_graph say to add a node first instead of showing an error.
+- The name comes filled in (new_model_1, or the next free number), so Enter takes it; the name is checked as you type. Choose Simple pathway under Start from for the old two-node starter.
+- The mini Stroop lesson now builds its model from a blank start, with the inputs below the response.
+
+The Components panel
+- Each icon in the strip opens the same folding tree as the open panel, starting at its category; components come first and groups below them, and folds stay as you left them. The keyboard moves, opens and closes folds, and picks.
+- Drag the open panel's edge to make it wider or narrower; it remembers the width, and double-click puts it back.
+- Recent is a setting, off by default (Settings ▸ Appearance ▸ Components panel): the last few used, those used in the last hour (or a time you choose), or those used this session, with Clear recent components.
+- Mechanisms and ProcessingMechanism use an oval icon, the shape of a mechanism on the graph. LeabraMechanism, deprecated in PsyNeuLink, is no longer in the panel; models that use it still open and run.
+
+Placing components
+- A component you pick up stays picked up: each click on the graph places another, until Esc or Done, and each is its own Undo. Clicking the component again keeps it picked up. Prefer one at a time? Settings ▸ General ▸ Editing the graph ▸ Place once.
+- You can see when you're placing: the strip shows the picked component with a +∞ badge, an outline follows the pointer, and a hint bar has a Done button.
+- Placing quickly writes each component into your code once, under its own name.
+
+The Inspector
+- Click a node's name at the top of the Inspector to rename it; for nodes you placed, the name changes everywhere your code uses it.
+- A Size field at the top of Ports sets how many units each input has, written into your code as input_shapes. Each is one step to Undo.
+
+Running and training
+- A run that never finishes can be stopped (Stop, or ⌘.), and has a time limit (two minutes unless you change it). The trials that finished are kept, and the Run tab says which trial was running and why it likely stuck.
+- A Learn whose loss blows up finishes and says so, with a suggestion to try a smaller learning rate.
+- After a Learn, the next Run shows its trials live again.
+- + Add trial copies the last trial instead of adding zeros.
+
+The graph and tooltips
+- A line between two stacked nodes is drawn straight, center to center.
+- Every tooltip is the app's own: never cut off at the window's edge, shown for the keyboard as well as the mouse, and Reduce motion is respected. A node's tooltip gives its name and PsyNeuLink type.
+- The menu bar keeps the model's name whole in a narrow window.
+
+A model engine crash is never silent
+- If the model engine crashes while opening or running a model, PsyNeuView restarts it and says so, and Report a Problem includes the crash.
+
 ## PsyNeuView 0.6.19
 
 _Released 2026-12-09 · [`v0.6.19`](https://github.com/jonhanke-nam/PsyNeuView-releases/releases/tag/v0.6.19)_
