@@ -7,6 +7,130 @@
         <language>en</language>
         <!-- New releases are prepended here by scripts/update-appcast.sh -->
         <item>
+            <title>Version 0.6.21-rc5</title>
+            <description><![CDATA[
+<p>This release carries PsyNeuView 0.6.28.</p>
+<p>New in rc5</p>
+<ul>
+<li>A test release with no changes of its own. It checks that a newer update replaces one already downloaded, so one restart reaches the latest.</li>
+</ul>
+<p>From rc4</p>
+<p>The PsyNeuView menu</p>
+<ul>
+<li>The word &quot;PsyNeuView&quot; at the left of the toolbar is now a menu: About PsyNeuView, Check for Updates…, Settings…, Restart PsyNeuView and Restart model engine. The Mac app&#x27;s own PsyNeuView menu has the same items.</li>
+<li>About PsyNeuView shows the versions at a glance (the app, PsyNeuView and PsyNeuLink), under its name and in its tooltip.</li>
+</ul>
+<p>Help, in a clearer order</p>
+<ul>
+<li>Help now lists Tutorials and walkthroughs first, then Keyboard Shortcuts, View Logs and Report a Problem…. The Mac app&#x27;s Help menu matches, and it has a Tutorials menu too.</li>
+</ul>
+<p>About, in one place</p>
+<ul>
+<li>About lives in Settings ▸ About, whether you open it from the PsyNeuView menu or the Mac app&#x27;s menu. It shows the same versions as the app&#x27;s About window, with Copy versions to paste them into a message, and adds where the app runs from, where its data is, any other PsyNeuLink sources, whether it&#x27;s a test build, and how long starting up usually takes on this Mac.</li>
+</ul>
+<p>Check for Updates</p>
+<ul>
+<li>PsyNeuView ▸ Check for Updates… and Settings ▸ General ▸ Updates ▸ Check now look for a new version of the app straight away. The app&#x27;s update window says what it found.</li>
+</ul>
+<p>Restart PsyNeuView</p>
+<ul>
+<li>PsyNeuView ▸ Restart PsyNeuView restarts PsyNeuView and reloads the window. If a model has unsaved changes it asks first: Save, Don&#x27;t save or Cancel. With automatic versions on, it keeps a version and restarts without asking.</li>
+</ul>
+<p>View Logs</p>
+<ul>
+<li>Help ▸ View Logs opens the app&#x27;s Logs window. In a browser it shows PsyNeuView&#x27;s own recent log lines, with your file paths and any personal details taken out.</li>
+</ul>
+<p>Start a report</p>
+<ul>
+<li>Settings ▸ Problem reports ▸ Start a report… opens the app&#x27;s Report a Problem window. In a browser, Settings ▸ About adds Copy diagnostics beside Download diagnostics.</li>
+</ul>
+<p>Developer tools</p>
+<ul>
+<li>With developer mode on, Settings ▸ Developer ▸ Developer tools has the app&#x27;s developer commands: Switch branch…, Pull now, Run self-check…, Re-run setup…, Open API docs, Copy backend URL, Reveal in Finder, Open in editor and Copy app diagnostics.</li>
+</ul>
+<p>Updates</p>
+<ul>
+<li>A newer update now replaces one that was already downloaded and waiting, so you never install an older version by mistake.</li>
+<li>The update notice&#x27;s button names what it installs: &quot;Restart to update to 0.6.21-rc4&quot;, for example.</li>
+</ul>
+<p>The walkthrough ring sample</p>
+<ul>
+<li>In Settings ▸ Tutorials, the sample ring now has a caption (&quot;Sample: how the ring looks&quot;) and pulses only briefly after you change it, or while you point at it, instead of all the time.</li>
+</ul>
+<p>From rc3</p>
+<p>Starting up</p>
+<ul>
+<li>The starting window no longer says &quot;Taking longer than usual&quot; on ordinary starts. &quot;Usual&quot; now means this Mac&#x27;s own times for the same kind of start (a plain start, after an update, installing a PsyNeuLink update, or the first start), and it is judged on the whole start, not one step.</li>
+<li>Steps that are slow for a known reason, like installing a PsyNeuLink update or the first load after new packages, say what they&#x27;re doing and how long they usually take here.</li>
+<li>Each start&#x27;s step times are kept on this Mac only (the last 200 starts) and summarized in Report a Problem and in the Logs window&#x27;s Startup times section. Nothing is sent anywhere.</li>
+</ul>
+<p>From rc2</p>
+<p>Everything out of date, in one place</p>
+<ul>
+<li>When something a result depends on changes (the code, the inputs, the trial set, the settings or the trained weights), the status bar now lists everything that is out of date, including views on tabs you aren&#x27;t looking at: for example &quot;● 2 out of date: Run results · show_graph (hidden)&quot;.</li>
+<li>Click a name to open its tab, even if the bottom panel is folded away. Click the count for a short list of what changed for each one.</li>
+<li>The Run, Run State, Learn and show_graph tabs get a small amber dot while something on them is out of date. Nothing moves when the dot comes or goes.</li>
+<li>Bring up to date redoes them one at a time, in the right order: Learn first, then Run, so the run uses the new weights, then show_graph. If that would take more than about 10 seconds, judging from last time, it asks first.</li>
+<li>Out-of-date results stay on screen, dimmed, until you bring them up to date. Renaming a node counts as a change, so it marks results out of date too; Undo makes them current again.</li>
+<li>In a narrow window (under 1000 pixels wide) the bar shows only the count; the list and the tab dots still name each one.</li>
+</ul>
+<p>Training now counts</p>
+<ul>
+<li>A run now remembers which weights it used. After a Learn, or Reset to the code&#x27;s weights, the run is marked out of date (&quot;the trained weights changed&quot;). Going back to the weights it used makes it current again.</li>
+</ul>
+<p>Re-run automatically, if you want</p>
+<ul>
+<li>Settings ▸ General ▸ Running models ▸ When something a result depends on changes: Mark it out of date (the default) or Re-run automatically when it&#x27;s quick.</li>
+<li>With the automatic choice, Run results are redone for you only when the last run took less than a time you set (2 seconds unless you change it), the code builds, and you have paused typing. A slow or failing run is just marked out of date, and isn&#x27;t retried.</li>
+<li>Learn is never re-run automatically. show_graph isn&#x27;t redrawn while its tab is hidden; it redraws when you open it.</li>
+</ul>
+<p>From rc1</p>
+<p>Versions of your models</p>
+<ul>
+<li>PsyNeuView can keep earlier versions of each model for you. They&#x27;re kept in PsyNeuView&#x27;s own folder, never in your project folder, and never written over your files.</li>
+<li>File ▸ Versions… lists a model&#x27;s versions, newest first: when, why (&quot;Before save&quot;, &quot;While editing&quot;, or the name you gave it), whether the code built, and how much changed. Select one to see how the code in the editor differs from it. It&#x27;s also at the top of Edit ▸ History….</li>
+<li>File ▸ Save a version… keeps the code in the editor under a name you choose, such as &quot;before adding learning&quot;. A named version is never removed automatically.</li>
+<li>Open as a copy writes a version as a new file beside your model, with its layout, and opens it. Rename and Delete are there too.</li>
+</ul>
+<p>Restore, with the layout</p>
+<ul>
+<li>Restore puts a version&#x27;s code back in the editor, along with its layout and element names. Its trained weights come back only if you tick Also restore trained weights (off by default).</li>
+<li>What you had is kept first, so one ⌘Z brings back your code and your layout together. Your file changes only when you save (or when autosave does).</li>
+<li>A change made while a save is still finishing, such as a Restore, stays marked unsaved until you save it.</li>
+</ul>
+<p>Getting unsaved changes back</p>
+<ul>
+<li>If PsyNeuView or your computer stops while a model has unsaved changes, opening the model again offers them back: Recover, Show differences, or Keep the file as is.</li>
+</ul>
+<p>The first-edit question</p>
+<ul>
+<li>Automatic versions start off. The first time you edit a model, a small card at the bottom right asks once whether to keep them: Yes or Not now. It doesn&#x27;t take the keyboard, so you can keep typing and answer when you like.</li>
+</ul>
+<p>The settings</p>
+<ul>
+<li>Settings ▸ General ▸ Model files ▸ Versions: turn automatic versions on or off, how often a version is kept while you edit (every 5 minutes unless you change it), how many are kept (everything from the last hour, one an hour for a day, one a day for 30 days, at most 100 MB per model), the folder they&#x27;re in, and Delete all versions of this model….</li>
+<li>Saving a version never makes Save or typing wait.</li>
+</ul>
+<p>A Save button setting</p>
+<ul>
+<li>With autosave on, your model is saved for you, so the toolbar&#x27;s Save button hides and the controls after it close up. Settings ▸ Appearance ▸ Toolbar ▸ Show Save button: Automatic (the default), Always or Never. File ▸ Save, ⌘S and the unsaved dot beside the model&#x27;s name are always there.</li>
+</ul>
+<p>The shared hosted PsyNeuView</p>
+<ul>
+<li>On the hosted PsyNeuView, shared by several people, versions are off and the question is never asked. File ▸ Versions… and Save a version… are grayed out, and Settings says why.</li>
+</ul>
+            ]]></description>
+            <pubDate>Sat, 12 Dec 2026 08:53:36 +0000</pubDate>
+            <sparkle:channel>candidates</sparkle:channel>
+            <sparkle:version>0.6.21rc5</sparkle:version>
+            <sparkle:shortVersionString>0.6.21-rc5</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <enclosure url="https://github.com/jonhanke-nam/PsyNeuView-releases/releases/download/v0.6.21-rc5/PsyNeuView-0.6.21-rc5.dmg"
+                       length="68957672"
+                       type="application/octet-stream"
+                       sparkle:edSignature="SfBbfkjOY0VEsuwaPtbB4w6ukcCb1gUcH6frIk7KoLpii9TBVIpkZqZT16JuVnaE8xmt5ZvHvc7B5o9oV6cgAg==" />
+        </item>
+        <item>
             <title>Version 0.6.21-rc4</title>
             <description><![CDATA[
 <p>This release carries PsyNeuView 0.6.28.</p>
