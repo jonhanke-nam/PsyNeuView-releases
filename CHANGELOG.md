@@ -9,6 +9,46 @@ message when a version is cut.
 
 Downloads for every version: https://github.com/jonhanke-nam/PsyNeuView-releases/releases
 
+## PsyNeuView 0.6.21
+
+_Released 2026-12-15 · [`v0.6.21`](https://github.com/jonhanke-nam/PsyNeuView-releases/releases/tag/v0.6.21)_
+
+This release carries PsyNeuView 0.6.28.
+
+Versions of your models
+- PsyNeuView can keep earlier versions of each model, in its own folder: never in your project folder, and never written over your files. It starts off; the first time you edit a model, a small card asks once whether to turn it on.
+- File ▸ Versions… lists a model's versions, newest first, and shows how each differs from the code in the editor. File ▸ Save a version… keeps one under a name you choose, and a named version is never removed automatically.
+- Restore brings back a version's code with its layout and element names; one ⌘Z undoes it. Trained weights come back only if you ask. Open as a copy writes a version as a new file beside your model.
+- If PsyNeuView or your computer stops while a model has unsaved changes, opening the model again can offer them back.
+- Settings ▸ General ▸ Model files ▸ Versions sets how often a version is kept, how many, and for how long.
+
+Everything out of date, in one place
+- When something a result depends on changes (the code, the inputs, the trial set, the settings or the trained weights), the status bar lists everything that is out of date, including views on tabs you aren't looking at. Those tabs get a small amber dot.
+- Bring up to date redoes them in the right order, and asks first if that is likely to take more than about 10 seconds. Out-of-date results stay on screen, dimmed, until then; Undo makes them current again.
+- A run remembers which trained weights it used, so training again marks it out of date.
+- If you prefer, quick runs can be redone automatically: Settings ▸ General ▸ Running models. Training is never redone automatically.
+
+The PsyNeuView menu, and Help
+- The word "PsyNeuView" at the left of the toolbar is now a menu: About PsyNeuView (with the version numbers), Check for Updates…, Settings…, Restart PsyNeuView and Restart model engine. The Mac app's own menus match.
+- Help lists Tutorials and walkthroughs first, then Keyboard Shortcuts, View Logs and Report a Problem….
+- About is in one place, Settings ▸ About, with Copy versions and how long starting up usually takes on this Mac.
+- Settings also has Check now for updates, Start a report…, and, with developer mode on, the app's developer tools.
+
+Starting up and updating
+- The starting window says "Taking longer than usual" only when a start really is slow compared with this Mac's own starts of the same kind. Steps that are slow for a known reason say so.
+- Each start's step times are kept on this Mac only, and summarized in Report a Problem and the Logs window. Nothing is sent anywhere.
+- A newer update replaces one that was already downloaded and waiting, and the update button names the version it installs.
+
+Saving
+- A change made while a save is still finishing stays marked unsaved until you save it.
+- With autosave on, the toolbar's Save button hides. Settings ▸ Appearance ▸ Toolbar ▸ Show Save button can keep it always, or never. File ▸ Save, ⌘S and the unsaved dot are always there.
+
+The walkthrough ring sample
+- In Settings ▸ Tutorials, the sample ring has a caption and pulses only briefly after you change it or point at it.
+
+The shared hosted PsyNeuView
+- Versions are off there, and the question is never asked.
+
 ## PsyNeuView 0.6.20
 
 _Released 2026-12-11 · [`v0.6.20`](https://github.com/jonhanke-nam/PsyNeuView-releases/releases/tag/v0.6.20)_
