@@ -7,6 +7,61 @@
         <language>en</language>
         <!-- New releases are prepended here by scripts/update-appcast.sh -->
         <item>
+            <title>Version 0.6.21</title>
+            <description><![CDATA[
+<p>This release carries PsyNeuView 0.6.28.</p>
+<p>Versions of your models</p>
+<ul>
+<li>PsyNeuView can keep earlier versions of each model, in its own folder: never in your project folder, and never written over your files. It starts off; the first time you edit a model, a small card asks once whether to turn it on.</li>
+<li>File ▸ Versions… lists a model&#x27;s versions, newest first, and shows how each differs from the code in the editor. File ▸ Save a version… keeps one under a name you choose, and a named version is never removed automatically.</li>
+<li>Restore brings back a version&#x27;s code with its layout and element names; one ⌘Z undoes it. Trained weights come back only if you ask. Open as a copy writes a version as a new file beside your model.</li>
+<li>If PsyNeuView or your computer stops while a model has unsaved changes, opening the model again can offer them back.</li>
+<li>Settings ▸ General ▸ Model files ▸ Versions sets how often a version is kept, how many, and for how long.</li>
+</ul>
+<p>Everything out of date, in one place</p>
+<ul>
+<li>When something a result depends on changes (the code, the inputs, the trial set, the settings or the trained weights), the status bar lists everything that is out of date, including views on tabs you aren&#x27;t looking at. Those tabs get a small amber dot.</li>
+<li>Bring up to date redoes them in the right order, and asks first if that is likely to take more than about 10 seconds. Out-of-date results stay on screen, dimmed, until then; Undo makes them current again.</li>
+<li>A run remembers which trained weights it used, so training again marks it out of date.</li>
+<li>If you prefer, quick runs can be redone automatically: Settings ▸ General ▸ Running models. Training is never redone automatically.</li>
+</ul>
+<p>The PsyNeuView menu, and Help</p>
+<ul>
+<li>The word &quot;PsyNeuView&quot; at the left of the toolbar is now a menu: About PsyNeuView (with the version numbers), Check for Updates…, Settings…, Restart PsyNeuView and Restart model engine. The Mac app&#x27;s own menus match.</li>
+<li>Help lists Tutorials and walkthroughs first, then Keyboard Shortcuts, View Logs and Report a Problem….</li>
+<li>About is in one place, Settings ▸ About, with Copy versions and how long starting up usually takes on this Mac.</li>
+<li>Settings also has Check now for updates, Start a report…, and, with developer mode on, the app&#x27;s developer tools.</li>
+</ul>
+<p>Starting up and updating</p>
+<ul>
+<li>The starting window says &quot;Taking longer than usual&quot; only when a start really is slow compared with this Mac&#x27;s own starts of the same kind. Steps that are slow for a known reason say so.</li>
+<li>Each start&#x27;s step times are kept on this Mac only, and summarized in Report a Problem and the Logs window. Nothing is sent anywhere.</li>
+<li>A newer update replaces one that was already downloaded and waiting, and the update button names the version it installs.</li>
+</ul>
+<p>Saving</p>
+<ul>
+<li>A change made while a save is still finishing stays marked unsaved until you save it.</li>
+<li>With autosave on, the toolbar&#x27;s Save button hides. Settings ▸ Appearance ▸ Toolbar ▸ Show Save button can keep it always, or never. File ▸ Save, ⌘S and the unsaved dot are always there.</li>
+</ul>
+<p>The walkthrough ring sample</p>
+<ul>
+<li>In Settings ▸ Tutorials, the sample ring has a caption and pulses only briefly after you change it or point at it.</li>
+</ul>
+<p>The shared hosted PsyNeuView</p>
+<ul>
+<li>Versions are off there, and the question is never asked.</li>
+</ul>
+            ]]></description>
+            <pubDate>Tue, 15 Dec 2026 05:34:25 +0000</pubDate>
+            <sparkle:version>0.6.21</sparkle:version>
+            <sparkle:shortVersionString>0.6.21</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <enclosure url="https://github.com/jonhanke-nam/PsyNeuView-releases/releases/download/v0.6.21/PsyNeuView-0.6.21.dmg"
+                       length="68916990"
+                       type="application/octet-stream"
+                       sparkle:edSignature="vHpWFL/MkmNGxnDNs59HOrFe7aZgTTt10IzFnrRmvqnSOA+VlGq286vOrsMyd6v+A4AwVgzoDOYCC/ZLrEERBg==" />
+        </item>
+        <item>
             <title>Version 0.6.21-rc5</title>
             <description><![CDATA[
 <p>This release carries PsyNeuView 0.6.28.</p>
