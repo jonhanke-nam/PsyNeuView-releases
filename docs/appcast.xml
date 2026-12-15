@@ -7,6 +7,91 @@
         <language>en</language>
         <!-- New releases are prepended here by scripts/update-appcast.sh -->
         <item>
+            <title>Version 0.6.22-rc1</title>
+            <description><![CDATA[
+<p>This release carries PsyNeuView 0.6.29.</p>
+<p>Updating from 0.6.21, this one time</p>
+<ul>
+<li>0.6.21 downloads this update itself, and it still has the old fault: if you press Install and restart while the download is going on, nothing happens. Leave the window open until the notice says Restart to update to 0.6.22, then press that. It can take a few minutes.</li>
+<li>From 0.6.22 on, you can press the button at any time.</li>
+</ul>
+<p>Updates</p>
+<ul>
+<li>While an update downloads, the notice at the top shows how far along it is: &quot;Downloading 0.6.23… 40%&quot;.</li>
+<li>Press Restart when ready and PsyNeuView remembers it: it restarts by itself once the download has finished. Cancel takes it back.</li>
+<li>A slow, stuck or failed download says so in plain words, with Try again.</li>
+<li>Before restarting, PsyNeuView asks about unsaved changes: Save, Don&#x27;t save or Cancel. It lets a file you are exporting finish first, and stops if you have typed a diary note and not added it.</li>
+<li>A diary that is recording goes on recording after the update.</li>
+<li>If you quit while an update is downloading, PsyNeuView asks first, because the download would start over next time.</li>
+<li>If replacing the app needs an administrator&#x27;s password, the update waits for you to press Install and restart instead of downloading by itself.</li>
+</ul>
+<p>Exporting files</p>
+<ul>
+<li>Exporting in the Mac app now opens the Mac&#x27;s save panel and then says where the file went. This covers run results, weights, trials, copies of a model, diagnostics and the diary.</li>
+<li>In 0.6.21 and earlier an export from the Mac app saved nothing, and the file&#x27;s text took the place of the PsyNeuView window or the window reloaded.</li>
+<li>In a web browser an export is a download, as before, and PsyNeuView now says so.</li>
+</ul>
+<p>The Mac&#x27;s menu bar</p>
+<ul>
+<li>File, Edit, View and Tutorials in the menu bar now do what PsyNeuView&#x27;s own menus do. Items that can&#x27;t run now are gray, panels that are showing have a check mark, and the keys you set in Settings show beside them.</li>
+<li>Keys that moved: ⌘N is New Model…, and New Window is ⇧⌘N. Open from Path… is ⌘O and Save a Copy as… is ⇧⌘S.</li>
+<li>The app&#x27;s Services menu is gone. Start Server and Stop Server are in the Development menu, and Restart PsyNeuView is in the PsyNeuView menu. Stop Server asks first if you have unsaved changes.</li>
+</ul>
+<p>A simpler title</p>
+<ul>
+<li>The toolbar shows the open model&#x27;s name and one quiet line under it: its file, where it comes from, and &quot;read only&quot; when it is. The colored tags are off.</li>
+<li>Click the name for a card that starts with whether you can edit the model, why not, and the button that helps. It also has the format, the autosave settings and the file&#x27;s folder.</li>
+<li>To have the tags back, turn on Settings ▸ Appearance ▸ Toolbar ▸ Show tags beside the model name.</li>
+</ul>
+<p>New Model…</p>
+<ul>
+<li>It now asks before it replaces a model with unsaved changes, as opening another model always did.</li>
+</ul>
+<p>A diary of your session</p>
+<ul>
+<li>File ▸ Start diary session…, in the window or in the Mac&#x27;s menu bar, records what you do with your models until you stop it: the models you open, each save with its code, each run with a short summary of its results, errors, and your own notes. Nothing is recorded until you start a session.</li>
+<li>A red Recording label shows in the toolbar the whole time. Press it to open the diary; Pause beside it records nothing until you press Resume.</li>
+<li>File ▸ Diary… shows the session, newest first, with a box for notes, and lists your earlier sessions.</li>
+<li>Export to Markdown saves a session as one text file: your code in blocks, your runs as tables, and your notes.</li>
+<li>The diary stays on this computer, in PsyNeuView&#x27;s own folder, never in your project folder. It isn&#x27;t part of a problem report.</li>
+<li>The code of each save is kept as a version of the model, so File ▸ Versions… has it too. Versions in a diary are never removed automatically.</li>
+</ul>
+<p>Dictate with your voice</p>
+<ul>
+<li>Turn it on in Settings ▸ General ▸ Voice input. It starts off. A microphone button then shows beside the diary&#x27;s note box, and beside the AI assistant&#x27;s message box if you use the assistant.</li>
+<li>Hold the button and speak, or click it to start and again to stop. ⇧⌘D does the same from the box, and Escape stops. A red Listening label shows while the microphone is open.</li>
+<li>Your speech is turned into text on this Mac only. Nothing you say is sent anywhere, and no audio is kept. The words land in the box for you to edit first.</li>
+<li>PsyNeuLink names are written as in code: &quot;transfer mechanism&quot; becomes TransferMechanism.</li>
+<li>A note you dictated is marked as spoken in the diary and in the exported file. While the diary is paused, the microphone button is grayed.</li>
+<li>The first time you press the button, macOS asks whether PsyNeuView may use the microphone and speech recognition. If you said no, the message beside the button links to the right page of System Settings.</li>
+<li>In a web browser, dictation works only in a recent Chrome that can keep speech on your computer. Anywhere else the button is grayed and says why.</li>
+</ul>
+<p>Check for Updates, in the window</p>
+<ul>
+<li>Check for Updates… now shows &quot;Checking…&quot; and then the answer at the top of the PsyNeuView window: you&#x27;re up to date, a newer version was found with a button to restart to it, or what went wrong in plain words. It used to open a separate window.</li>
+<li>Settings ▸ General ▸ Updates ▸ Check now says the answer under the button.</li>
+</ul>
+<p>Also fixed</p>
+<ul>
+<li>Running PsyNeuView no longer changes files inside the app, so macOS goes on seeing it as whole and signed. Updating from an earlier version puts this right.</li>
+<li>The Inspector no longer says &quot;PsyNeuLink 0+unknown&quot; when PsyNeuLink was installed from GitHub.</li>
+</ul>
+<p>The shared hosted PsyNeuView</p>
+<ul>
+<li>The diary and dictation are off there.</li>
+</ul>
+            ]]></description>
+            <pubDate>Tue, 15 Dec 2026 22:32:52 +0000</pubDate>
+            <sparkle:channel>candidates</sparkle:channel>
+            <sparkle:version>0.6.22rc1</sparkle:version>
+            <sparkle:shortVersionString>0.6.22-rc1</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <enclosure url="https://github.com/jonhanke-nam/PsyNeuView-releases/releases/download/v0.6.22-rc1/PsyNeuView-0.6.22-rc1.dmg"
+                       length="74119117"
+                       type="application/octet-stream"
+                       sparkle:edSignature="dhvWl1GqNK9RiYKbr9iYY+r83Kh8GuunR+zhMaulJDJ/6bMZiUUBwyMD1EaIkWbQr+usA4klAZSPJRjOCoetCQ==" />
+        </item>
+        <item>
             <title>Version 0.6.21</title>
             <description><![CDATA[
 <p>This release carries PsyNeuView 0.6.28.</p>
