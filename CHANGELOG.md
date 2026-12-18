@@ -9,6 +9,139 @@ message when a version is cut.
 
 Downloads for every version: https://github.com/jonhanke-nam/PsyNeuView-releases/releases
 
+## PsyNeuView 0.6.22
+
+_Released 2026-12-18 · [`v0.6.22`](https://github.com/jonhanke-nam/PsyNeuView-releases/releases/tag/v0.6.22)_
+
+This release carries PsyNeuView 0.6.29.
+
+Updating from 0.6.21, this one time
+- 0.6.21 downloads this update itself, and it still has the old fault: if you press Install and restart while the download is going on, nothing happens. Leave the window open until the notice says Restart to update to 0.6.22, then press that. It can take a few minutes.
+- From 0.6.22 on, you can press the button at any time.
+
+Updates
+- While an update downloads, the notice at the top shows how far along it is: "Downloading 0.6.23… 40%".
+- Press Restart when ready and PsyNeuView remembers it: it restarts by itself once the download has finished. Cancel takes it back.
+- A slow, stuck or failed download says so in plain words, with Try again.
+- Before restarting, PsyNeuView asks about unsaved changes: Save, Don't save or Cancel. It lets a file you are exporting finish first, and stops if you have typed a diary note and not added it.
+- A diary that is recording goes on recording after the update.
+- If you quit while an update is downloading, PsyNeuView asks first, because the download would start over next time.
+- If replacing the app needs an administrator's password, the update waits for you to press Install and restart instead of downloading by itself.
+
+Exporting files
+- Exporting in the Mac app now opens the Mac's save panel and then says where the file went. This covers run results, weights, trials, copies of a model, diagnostics and the diary.
+- In 0.6.21 and earlier an export from the Mac app saved nothing, and the file's text took the place of the PsyNeuView window or the window reloaded.
+- In a web browser an export is a download, as before, and PsyNeuView now says so.
+
+The Mac's menu bar
+- File, Edit, View and Tutorials in the menu bar now do what PsyNeuView's own menus do. Items that can't run now are gray, panels that are showing have a check mark, and the keys you set in Settings show beside them.
+- Keys that moved: ⌘N is New Model…, and New Window is ⇧⌘N. Open from Path… is ⌘O and Save a Copy as… is ⇧⌘S.
+- The app's Services menu is gone. Start Server and Stop Server are in the Development menu, and Restart PsyNeuView is in the PsyNeuView menu. Stop Server asks first if you have unsaved changes.
+
+A simpler title
+- The toolbar shows the open model's name and one quiet line under it: its file, where it comes from, and "read only" when it is. The colored tags are off.
+- Click the name for a card that starts with whether you can edit the model, why not, and the button that helps. It also has the format, the autosave settings and the file's folder.
+- To have the tags back, turn on Settings ▸ Appearance ▸ Toolbar ▸ Show tags beside the model name.
+
+Your code is kept when you change the graph
+- With code you hadn't saved yet, deleting or adding a node, drawing a connection, adding learning or adding a condition could throw that code away and save the file without it. Now what you typed is kept and saved along with the change, and one Undo takes back only the change to the graph.
+- If the code you typed can't be built, the change to the graph is refused, with the reason, and your code stays as it is.
+- Choosing how the graph is shown, such as Learning, Controller, the layout or a nested composition, also keeps code you haven't saved.
+
+Read-only models
+- Why a model is read only now shows when you try to change its code, with the button that helps, instead of sitting above the code all the time. The line under the model's name still says "read only".
+
+New Model…
+- It now asks before it replaces a model with unsaved changes, as opening another model always did.
+
+A diary of your session
+- File ▸ Start diary session…, in the window or in the Mac's menu bar, records what you do with your models until you stop it: the models you open, each save with its code, each run with a short summary of its results, errors, and your own notes. Nothing is recorded until you start a session.
+- A red Recording label shows in the toolbar the whole time. Press it to open the diary; Pause beside it records nothing until you press Resume.
+- File ▸ Diary… shows the session, newest first, with a box for notes, and lists your earlier sessions.
+- Export to Markdown saves a session as one text file: your code in blocks, your runs as tables, and your notes.
+- The diary stays on this computer, in PsyNeuView's own folder, never in your project folder. It isn't part of a problem report.
+- The code of each save is kept as a version of the model, so File ▸ Versions… has it too. Versions in a diary are never removed automatically.
+
+Dictate with your voice
+- Turn it on in Settings ▸ General ▸ Voice input. It starts off. A microphone button then shows beside the diary's note box, and beside the AI assistant's message box if you use the assistant.
+- Hold the button and speak, or click it to start and again to stop. ⇧⌘D does the same from the box, and Escape stops. A red Listening label shows while the microphone is open.
+- Your speech is turned into text on this Mac only. Nothing you say is sent anywhere, and no audio is kept. The words land in the box for you to edit first.
+- PsyNeuLink names are written as in code: "transfer mechanism" becomes TransferMechanism.
+- A note you dictated is marked as spoken in the diary and in the exported file. While the diary is paused, the microphone button is grayed.
+- The first time you press the button, macOS asks whether PsyNeuView may use the microphone and speech recognition. If you said no, the message beside the button links to the right page of System Settings.
+- In a web browser, dictation works only in a recent Chrome that can keep speech on your computer. Anywhere else the button is grayed and says why.
+
+Check for Updates, in the window
+- Check for Updates… now shows "Checking…" and then the answer at the top of the PsyNeuView window: you're up to date, a newer version was found with a button to restart to it, or what went wrong in plain words. It used to open a separate window.
+- Settings ▸ General ▸ Updates ▸ Check now says the answer under the button.
+
+Scheduling, in plain words
+- The Inspector shows each composition's schedule in plain words, such as "A run ends after its last trial". The separate Scheduler tab is gone.
+- A small clock sits by each node that has a scheduling condition. Settings ▸ Appearance can turn it off.
+- To add a condition, pick it in the Components panel and drop it on the node that waits; the form then asks for the rest.
+- A model that can never finish is shown in red, with the reason and the fixes, and isn't run until it is changed. Editing and saving always work.
+- A trial that ends only when a value is reached, with nothing else to stop it, is marked in yellow, with Add a limit…. A run whose value is never reached is stopped after 1,000 passes and says where it waited.
+- New conditions: When a function says yes and When a function says no, which ask one of your model's own functions.
+- A new guided walkthrough, Scheduling: when each node runs. It takes about 4 minutes, with a new demo model.
+
+Ports and element names
+- Rename a port on the graph: expand the node and double-click the port's name.
+- The Inspector can name each number of a port's value, such as red_ink and green_ink. The names are kept beside the model, never in its code.
+
+Course mode
+- File ▸ Start course session… records your work on an assignment. Review and hand in… shows the whole record, lets you add notes, and saves one file to hand in. Nothing is uploaded, and the AI assistant is off for the session.
+
+A simpler top bar
+- Tutorials are now inside the Help menu and the PsyNeuView menu. The Tutorials and Save buttons are hidden unless you turn them on in Settings.
+- In the Components menu, compositions come first, then mechanisms, projections and functions.
+
+The graph
+- Arrows meet their nodes without corners, in fewer pieces, and follow show_graph's course more closely. A node's arrow back to itself sits where show_graph draws it, at about its size.
+- Fit no longer leaves a redrawn graph off-center.
+- Every option of the show_graph tab now draws on every bundled and Library model. An option with nothing to show is grayed out with the reason, and one PsyNeuLink can't draw says so plainly while the rest of the picture is still drawn.
+- Clicking several show_graph options quickly draws only the newest one, and pictures no longer get slower the longer PsyNeuView is open.
+
+Convert to Standard Format never changes your model
+- Convert keeps every line you wrote. It adds only PsyNeuView's header and section headings, so all the bundled and Library models now convert.
+- Convert first checks that the converted file still builds the same model and gives the same results. If anything would change, it converts nothing and says why.
+- A model you can't change where it is, such as a Library model, offers Save a converted copy as… instead. Converting a file in your own PsyNeuLink checkout says so first and offers the copy.
+- Revert to Original asks before it replaces code you haven't saved.
+- If you edit the code while Convert is checking it, the list of what wasn't converted says it is about the earlier code, with Check again.
+
+Read-only models
+- The Components panel says a model is read only when you try to add to it, with the button that helps.
+- A PsyNeuLink copy downloaded from GitHub or PyPI stays read only after you switch to another PsyNeuLink.
+
+AI assistant
+- The experimental assistant can use a ChatGPT subscription through Codex, and Test connection now works for OpenAI keys.
+- If a Claude session outside the app uses PsyNeuView's MCP server, restart that session after updating.
+
+MDF
+- XOR Learning exports to MDF, and a model imported from MDF keeps its weights and settings.
+
+Problem reports (for developers)
+- Settings ▸ Developer has a first look at automatic problem reports: what a report would hold, and "See what would be sent". Nothing is sent.
+
+Also fixed
+- Running a model with one composition inside another could fail on PsyNeuLink 0.21 or newer, with an error ending "is not in Component." It runs again.
+- Running PsyNeuView no longer changes files inside the app, so macOS goes on seeing it as whole and signed. Updating from an earlier version puts this right.
+- A switch you had just changed in Settings, such as Autosave, could go back by itself a moment later. It now stays as you set it.
+- Messages show in front of Settings and other dialogs instead of dimmed behind them.
+- The Inspector no longer says "PsyNeuLink 0+unknown" when PsyNeuLink was installed from GitHub.
+- PsyNeuView no longer keeps every model it has opened in memory, so long sessions stay light.
+- Starting a tutorial asks about your own edits first, and tutorials start from a known state.
+- Opening or importing a model asks again if you typed in the current one while the new one was opening, so unsaved code is never lost without a word.
+- In the PyTorch view, nodes inside a nested composition keep their input and output colors.
+- The first start after an update is much faster: PsyNeuView reuses the Python setup it already has and updates only what changed, instead of building a new one.
+- The starting window's time estimates are right again: installing a PsyNeuLink update no longer says "usually about 1 s".
+- PsyNeuView uses much less memory: its server no longer loads PsyNeuLink or PyTorch, and the model runner lets go of a model once it is idle.
+- Importing an MDF file no longer holds up the app, and runs with the same protections as opening a model.
+- A model that starts a program of its own can no longer make opening it fail with a confusing error.
+- After switching PsyNeuLink in Settings, Settings describes the new one.
+
+The shared hosted PsyNeuView
+- The diary and dictation are off there.
+
 ## PsyNeuView 0.6.21
 
 _Released 2026-12-15 · [`v0.6.21`](https://github.com/jonhanke-nam/PsyNeuView-releases/releases/tag/v0.6.21)_
