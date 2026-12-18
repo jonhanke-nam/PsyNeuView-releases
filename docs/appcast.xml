@@ -7,6 +7,53 @@
         <language>en</language>
         <!-- New releases are prepended here by scripts/update-appcast.sh -->
         <item>
+            <title>Version 0.6.23-rc1</title>
+            <description><![CDATA[
+<p>This release carries PsyNeuView 0.6.30.</p>
+<p>Running and learning</p>
+<ul>
+<li>Run, Learn and Run State are now one tab, Execution. Across the top: Run, Learn, the execution mode and Reset.</li>
+<li>Inputs fold away under the buttons, with a one-line summary such as &quot;5 trials&quot;. Open them to choose the trial set and edit the trials.</li>
+<li>After a run the tab shows three columns: the controls, the model&#x27;s output, and a new chart of the outputs. All three follow the step bar.</li>
+<li>The chart can show trials or time steps.</li>
+<li>&quot;Phase&quot; is now called &quot;time step&quot;, and PsyNeuLink&#x27;s internal names no longer appear in Run state.</li>
+<li>Per-trial values fold, with a heading for each time step.</li>
+<li>Learn has a keyboard shortcut: ⇧⌘Enter.</li>
+</ul>
+<p>The graph</p>
+<ul>
+<li>Expanding a node makes room for it, so it no longer covers its neighbours. Folding it puts everything back. Settings ▸ Appearance can show expanded nodes as rounded boxes instead.</li>
+<li>Models with loops, such as the Stroop horse race, get a proper layout with the loop&#x27;s layers in their own row, not piled onto the top row.</li>
+<li>The Style tab is now the Graph Style menu in the bar above the graph, with the same controls.</li>
+<li>The &quot;updated layout&quot; notice compares the layouts themselves, so it no longer appears when nothing changed, and its button works even after you have moved nodes.</li>
+</ul>
+<p>The Inspector</p>
+<ul>
+<li>The model view has a Components section listing compositions, mechanisms and projections. Scheduling, Learning and Controller fold too. Empty sections start folded.</li>
+</ul>
+<p>Smaller changes</p>
+<ul>
+<li>The Components panel starts closed at every launch. Settings can make it start open.</li>
+<li>The show_graph tab is marked &quot;(to be removed)&quot;. It still works, for comparison.</li>
+<li>On a read-only model, hovering a port&#x27;s name says why it can&#x27;t be renamed and offers to save a copy.</li>
+<li>Settings ▸ About shows a candidate&#x27;s full version and release date, and the commit PsyNeuView was built from.</li>
+</ul>
+<p>Fixed</p>
+<ul>
+<li>Expanding a circle node, or renaming a port in it, could crash the window on some screens.</li>
+</ul>
+            ]]></description>
+            <pubDate>Fri, 18 Dec 2026 21:36:00 +0000</pubDate>
+            <sparkle:channel>candidates</sparkle:channel>
+            <sparkle:version>0.6.23rc1</sparkle:version>
+            <sparkle:shortVersionString>0.6.23-rc1</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <enclosure url="https://github.com/jonhanke-nam/PsyNeuView-releases/releases/download/v0.6.23-rc1/PsyNeuView-0.6.23-rc1.dmg"
+                       length="75038299"
+                       type="application/octet-stream"
+                       sparkle:edSignature="cUjkHOsPJHROlgpR+tV9tNYdJgL/KKl6R5SI/lEIO/DdA1FcpSYCgIujlSkkXcVEVopq0Lm6fb76Q5fESdl1Cw==" />
+        </item>
+        <item>
             <title>Version 0.6.22</title>
             <description><![CDATA[
 <p>This release carries PsyNeuView 0.6.29.</p>
