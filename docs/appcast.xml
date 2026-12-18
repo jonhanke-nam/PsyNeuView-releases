@@ -7,6 +7,170 @@
         <language>en</language>
         <!-- New releases are prepended here by scripts/update-appcast.sh -->
         <item>
+            <title>Version 0.6.22</title>
+            <description><![CDATA[
+<p>This release carries PsyNeuView 0.6.29.</p>
+<p>Updating from 0.6.21, this one time</p>
+<ul>
+<li>0.6.21 downloads this update itself, and it still has the old fault: if you press Install and restart while the download is going on, nothing happens. Leave the window open until the notice says Restart to update to 0.6.22, then press that. It can take a few minutes.</li>
+<li>From 0.6.22 on, you can press the button at any time.</li>
+</ul>
+<p>Updates</p>
+<ul>
+<li>While an update downloads, the notice at the top shows how far along it is: &quot;Downloading 0.6.23… 40%&quot;.</li>
+<li>Press Restart when ready and PsyNeuView remembers it: it restarts by itself once the download has finished. Cancel takes it back.</li>
+<li>A slow, stuck or failed download says so in plain words, with Try again.</li>
+<li>Before restarting, PsyNeuView asks about unsaved changes: Save, Don&#x27;t save or Cancel. It lets a file you are exporting finish first, and stops if you have typed a diary note and not added it.</li>
+<li>A diary that is recording goes on recording after the update.</li>
+<li>If you quit while an update is downloading, PsyNeuView asks first, because the download would start over next time.</li>
+<li>If replacing the app needs an administrator&#x27;s password, the update waits for you to press Install and restart instead of downloading by itself.</li>
+</ul>
+<p>Exporting files</p>
+<ul>
+<li>Exporting in the Mac app now opens the Mac&#x27;s save panel and then says where the file went. This covers run results, weights, trials, copies of a model, diagnostics and the diary.</li>
+<li>In 0.6.21 and earlier an export from the Mac app saved nothing, and the file&#x27;s text took the place of the PsyNeuView window or the window reloaded.</li>
+<li>In a web browser an export is a download, as before, and PsyNeuView now says so.</li>
+</ul>
+<p>The Mac&#x27;s menu bar</p>
+<ul>
+<li>File, Edit, View and Tutorials in the menu bar now do what PsyNeuView&#x27;s own menus do. Items that can&#x27;t run now are gray, panels that are showing have a check mark, and the keys you set in Settings show beside them.</li>
+<li>Keys that moved: ⌘N is New Model…, and New Window is ⇧⌘N. Open from Path… is ⌘O and Save a Copy as… is ⇧⌘S.</li>
+<li>The app&#x27;s Services menu is gone. Start Server and Stop Server are in the Development menu, and Restart PsyNeuView is in the PsyNeuView menu. Stop Server asks first if you have unsaved changes.</li>
+</ul>
+<p>A simpler title</p>
+<ul>
+<li>The toolbar shows the open model&#x27;s name and one quiet line under it: its file, where it comes from, and &quot;read only&quot; when it is. The colored tags are off.</li>
+<li>Click the name for a card that starts with whether you can edit the model, why not, and the button that helps. It also has the format, the autosave settings and the file&#x27;s folder.</li>
+<li>To have the tags back, turn on Settings ▸ Appearance ▸ Toolbar ▸ Show tags beside the model name.</li>
+</ul>
+<p>Your code is kept when you change the graph</p>
+<ul>
+<li>With code you hadn&#x27;t saved yet, deleting or adding a node, drawing a connection, adding learning or adding a condition could throw that code away and save the file without it. Now what you typed is kept and saved along with the change, and one Undo takes back only the change to the graph.</li>
+<li>If the code you typed can&#x27;t be built, the change to the graph is refused, with the reason, and your code stays as it is.</li>
+<li>Choosing how the graph is shown, such as Learning, Controller, the layout or a nested composition, also keeps code you haven&#x27;t saved.</li>
+</ul>
+<p>Read-only models</p>
+<ul>
+<li>Why a model is read only now shows when you try to change its code, with the button that helps, instead of sitting above the code all the time. The line under the model&#x27;s name still says &quot;read only&quot;.</li>
+</ul>
+<p>New Model…</p>
+<ul>
+<li>It now asks before it replaces a model with unsaved changes, as opening another model always did.</li>
+</ul>
+<p>A diary of your session</p>
+<ul>
+<li>File ▸ Start diary session…, in the window or in the Mac&#x27;s menu bar, records what you do with your models until you stop it: the models you open, each save with its code, each run with a short summary of its results, errors, and your own notes. Nothing is recorded until you start a session.</li>
+<li>A red Recording label shows in the toolbar the whole time. Press it to open the diary; Pause beside it records nothing until you press Resume.</li>
+<li>File ▸ Diary… shows the session, newest first, with a box for notes, and lists your earlier sessions.</li>
+<li>Export to Markdown saves a session as one text file: your code in blocks, your runs as tables, and your notes.</li>
+<li>The diary stays on this computer, in PsyNeuView&#x27;s own folder, never in your project folder. It isn&#x27;t part of a problem report.</li>
+<li>The code of each save is kept as a version of the model, so File ▸ Versions… has it too. Versions in a diary are never removed automatically.</li>
+</ul>
+<p>Dictate with your voice</p>
+<ul>
+<li>Turn it on in Settings ▸ General ▸ Voice input. It starts off. A microphone button then shows beside the diary&#x27;s note box, and beside the AI assistant&#x27;s message box if you use the assistant.</li>
+<li>Hold the button and speak, or click it to start and again to stop. ⇧⌘D does the same from the box, and Escape stops. A red Listening label shows while the microphone is open.</li>
+<li>Your speech is turned into text on this Mac only. Nothing you say is sent anywhere, and no audio is kept. The words land in the box for you to edit first.</li>
+<li>PsyNeuLink names are written as in code: &quot;transfer mechanism&quot; becomes TransferMechanism.</li>
+<li>A note you dictated is marked as spoken in the diary and in the exported file. While the diary is paused, the microphone button is grayed.</li>
+<li>The first time you press the button, macOS asks whether PsyNeuView may use the microphone and speech recognition. If you said no, the message beside the button links to the right page of System Settings.</li>
+<li>In a web browser, dictation works only in a recent Chrome that can keep speech on your computer. Anywhere else the button is grayed and says why.</li>
+</ul>
+<p>Check for Updates, in the window</p>
+<ul>
+<li>Check for Updates… now shows &quot;Checking…&quot; and then the answer at the top of the PsyNeuView window: you&#x27;re up to date, a newer version was found with a button to restart to it, or what went wrong in plain words. It used to open a separate window.</li>
+<li>Settings ▸ General ▸ Updates ▸ Check now says the answer under the button.</li>
+</ul>
+<p>Scheduling, in plain words</p>
+<ul>
+<li>The Inspector shows each composition&#x27;s schedule in plain words, such as &quot;A run ends after its last trial&quot;. The separate Scheduler tab is gone.</li>
+<li>A small clock sits by each node that has a scheduling condition. Settings ▸ Appearance can turn it off.</li>
+<li>To add a condition, pick it in the Components panel and drop it on the node that waits; the form then asks for the rest.</li>
+<li>A model that can never finish is shown in red, with the reason and the fixes, and isn&#x27;t run until it is changed. Editing and saving always work.</li>
+<li>A trial that ends only when a value is reached, with nothing else to stop it, is marked in yellow, with Add a limit…. A run whose value is never reached is stopped after 1,000 passes and says where it waited.</li>
+<li>New conditions: When a function says yes and When a function says no, which ask one of your model&#x27;s own functions.</li>
+<li>A new guided walkthrough, Scheduling: when each node runs. It takes about 4 minutes, with a new demo model.</li>
+</ul>
+<p>Ports and element names</p>
+<ul>
+<li>Rename a port on the graph: expand the node and double-click the port&#x27;s name.</li>
+<li>The Inspector can name each number of a port&#x27;s value, such as red_ink and green_ink. The names are kept beside the model, never in its code.</li>
+</ul>
+<p>Course mode</p>
+<ul>
+<li>File ▸ Start course session… records your work on an assignment. Review and hand in… shows the whole record, lets you add notes, and saves one file to hand in. Nothing is uploaded, and the AI assistant is off for the session.</li>
+</ul>
+<p>A simpler top bar</p>
+<ul>
+<li>Tutorials are now inside the Help menu and the PsyNeuView menu. The Tutorials and Save buttons are hidden unless you turn them on in Settings.</li>
+<li>In the Components menu, compositions come first, then mechanisms, projections and functions.</li>
+</ul>
+<p>The graph</p>
+<ul>
+<li>Arrows meet their nodes without corners, in fewer pieces, and follow show_graph&#x27;s course more closely. A node&#x27;s arrow back to itself sits where show_graph draws it, at about its size.</li>
+<li>Fit no longer leaves a redrawn graph off-center.</li>
+<li>Every option of the show_graph tab now draws on every bundled and Library model. An option with nothing to show is grayed out with the reason, and one PsyNeuLink can&#x27;t draw says so plainly while the rest of the picture is still drawn.</li>
+<li>Clicking several show_graph options quickly draws only the newest one, and pictures no longer get slower the longer PsyNeuView is open.</li>
+</ul>
+<p>Convert to Standard Format never changes your model</p>
+<ul>
+<li>Convert keeps every line you wrote. It adds only PsyNeuView&#x27;s header and section headings, so all the bundled and Library models now convert.</li>
+<li>Convert first checks that the converted file still builds the same model and gives the same results. If anything would change, it converts nothing and says why.</li>
+<li>A model you can&#x27;t change where it is, such as a Library model, offers Save a converted copy as… instead. Converting a file in your own PsyNeuLink checkout says so first and offers the copy.</li>
+<li>Revert to Original asks before it replaces code you haven&#x27;t saved.</li>
+<li>If you edit the code while Convert is checking it, the list of what wasn&#x27;t converted says it is about the earlier code, with Check again.</li>
+</ul>
+<p>Read-only models</p>
+<ul>
+<li>The Components panel says a model is read only when you try to add to it, with the button that helps.</li>
+<li>A PsyNeuLink copy downloaded from GitHub or PyPI stays read only after you switch to another PsyNeuLink.</li>
+</ul>
+<p>AI assistant</p>
+<ul>
+<li>The experimental assistant can use a ChatGPT subscription through Codex, and Test connection now works for OpenAI keys.</li>
+<li>If a Claude session outside the app uses PsyNeuView&#x27;s MCP server, restart that session after updating.</li>
+</ul>
+<p>MDF</p>
+<ul>
+<li>XOR Learning exports to MDF, and a model imported from MDF keeps its weights and settings.</li>
+</ul>
+<p>Problem reports (for developers)</p>
+<ul>
+<li>Settings ▸ Developer has a first look at automatic problem reports: what a report would hold, and &quot;See what would be sent&quot;. Nothing is sent.</li>
+</ul>
+<p>Also fixed</p>
+<ul>
+<li>Running a model with one composition inside another could fail on PsyNeuLink 0.21 or newer, with an error ending &quot;is not in Component.&quot; It runs again.</li>
+<li>Running PsyNeuView no longer changes files inside the app, so macOS goes on seeing it as whole and signed. Updating from an earlier version puts this right.</li>
+<li>A switch you had just changed in Settings, such as Autosave, could go back by itself a moment later. It now stays as you set it.</li>
+<li>Messages show in front of Settings and other dialogs instead of dimmed behind them.</li>
+<li>The Inspector no longer says &quot;PsyNeuLink 0+unknown&quot; when PsyNeuLink was installed from GitHub.</li>
+<li>PsyNeuView no longer keeps every model it has opened in memory, so long sessions stay light.</li>
+<li>Starting a tutorial asks about your own edits first, and tutorials start from a known state.</li>
+<li>Opening or importing a model asks again if you typed in the current one while the new one was opening, so unsaved code is never lost without a word.</li>
+<li>In the PyTorch view, nodes inside a nested composition keep their input and output colors.</li>
+<li>The first start after an update is much faster: PsyNeuView reuses the Python setup it already has and updates only what changed, instead of building a new one.</li>
+<li>The starting window&#x27;s time estimates are right again: installing a PsyNeuLink update no longer says &quot;usually about 1 s&quot;.</li>
+<li>PsyNeuView uses much less memory: its server no longer loads PsyNeuLink or PyTorch, and the model runner lets go of a model once it is idle.</li>
+<li>Importing an MDF file no longer holds up the app, and runs with the same protections as opening a model.</li>
+<li>A model that starts a program of its own can no longer make opening it fail with a confusing error.</li>
+<li>After switching PsyNeuLink in Settings, Settings describes the new one.</li>
+</ul>
+<p>The shared hosted PsyNeuView</p>
+<ul>
+<li>The diary and dictation are off there.</li>
+</ul>
+            ]]></description>
+            <pubDate>Fri, 18 Dec 2026 02:52:07 +0000</pubDate>
+            <sparkle:version>0.6.22</sparkle:version>
+            <sparkle:shortVersionString>0.6.22</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <enclosure url="https://github.com/jonhanke-nam/PsyNeuView-releases/releases/download/v0.6.22/PsyNeuView-0.6.22.dmg"
+                       length="74969185"
+                       type="application/octet-stream"
+                       sparkle:edSignature="RCgKTr9DyRraOkDKDfSe/qc8gTHeaXdLjXATepU/XdCaUmJ2Nmtk5RNT28nDlBlf4WYkLprzHBW/WQFOpP//Cg==" />
+        </item>
+        <item>
             <title>Version 0.6.22-rc5</title>
             <description><![CDATA[
 <p>This release carries PsyNeuView 0.6.29.</p>
