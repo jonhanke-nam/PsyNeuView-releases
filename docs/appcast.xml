@@ -7,6 +7,78 @@
         <language>en</language>
         <!-- New releases are prepended here by scripts/update-appcast.sh -->
         <item>
+            <title>Version 0.6.23-rc4</title>
+            <description><![CDATA[
+<p>This release carries PsyNeuView 0.6.30.</p>
+<p>Running and learning</p>
+<ul>
+<li>Run, Learn and Run State are now one tab, Execution. Across the top: Run, Learn, the execution mode and Reset.</li>
+<li>Inputs fold away under the buttons, with a one-line summary such as &quot;5 trials&quot;. Open them to choose the trial set and edit the trials.</li>
+<li>After a run the tab shows three columns: the controls, the model&#x27;s output, and a new chart of the outputs. All three follow the step bar.</li>
+<li>The chart can show trials or time steps.</li>
+<li>&quot;Phase&quot; is now called &quot;time step&quot;, and PsyNeuLink&#x27;s internal names no longer appear in Run state.</li>
+<li>Per-trial values fold, with a heading for each time step.</li>
+<li>Learn has a keyboard shortcut: ⇧⌘Enter. Run has one too: ⌘Enter, which also works in the code editor.</li>
+<li>The button you pressed stops what it started: while running, Run becomes Stop run; while learning, Learn becomes Stop learning. ⌘. stops either.</li>
+<li>Run and Learn wait for each other: while one is going, the other is grayed out and says how to stop it.</li>
+<li>A notice at the bottom right shows what is running, for how long, how far it has got and its time limit.</li>
+<li>Near the time limit PsyNeuView asks whether to keep going, rather than just stopping.</li>
+<li>Learn has its own time limit, 10 minutes by default (Settings ▸ General ▸ Running models). It counts the training only, not starting up.</li>
+<li>Stopping a learning keeps the weights learned so far, and &quot;Go back to the weights before this learning&quot; undoes it.</li>
+<li>A stopped run can run the rest of its trials, when the model keeps nothing from one trial to the next.</li>
+</ul>
+<p>The graph</p>
+<ul>
+<li>Expanding a node makes room for it, so it no longer covers its neighbours. Folding it puts everything back. Settings ▸ Appearance can show expanded nodes as rounded boxes instead.</li>
+<li>Models with loops, such as the Stroop horse race, get a proper layout with the loop&#x27;s layers in their own row, not piled onto the top row.</li>
+<li>The Style tab is now the Graph Style menu in the bar above the graph, with the same controls.</li>
+<li>The &quot;updated layout&quot; notice compares the layouts themselves, so it no longer appears when nothing changed, and its button works even after you have moved nodes.</li>
+</ul>
+<p>The Inspector</p>
+<ul>
+<li>The model view has a Components section listing compositions, mechanisms and projections. Scheduling, Learning and Controller fold too. Empty sections start folded.</li>
+</ul>
+<p>Smaller changes</p>
+<ul>
+<li>The Components panel starts closed at every launch. Settings can make it start open.</li>
+<li>The show_graph tab is now a developer setting (Settings ▸ Developer). It stays on if you used it; developer tabs and menu items have purple names.</li>
+<li>On a read-only model, hovering a port&#x27;s name says why it can&#x27;t be renamed and offers to save a copy.</li>
+<li>Settings ▸ About shows a candidate&#x27;s full version and release date, and the commit PsyNeuView was built from.</li>
+<li>The code editor and the Inspector size their text with the same control: smaller, A (back to normal size) and larger.</li>
+<li>The Inspector no longer shows the PsyNeuLink version at its top; the PsyNeuLink menu has it.</li>
+<li>Switching between Automatic and Custom layouts fits the whole model in view.</li>
+<li>In a narrow code editor the header switches to its compact form instead of overlapping, and its menus are no longer cut off.</li>
+<li>Parameter estimation says which kind of search space your PsyNeuLink accepts, a list or a dictionary, with an example.</li>
+<li>The Starting window shows long step notes in full, below the step, instead of cutting them off.</li>
+<li>The graph toolbar is simpler: Automatic ▾ | Custom ▾ for the layout, then Show, Nodes, Lines and Colors menus. You can keep several named custom layouts per model, and rearrange, flip or tidy them, all undoable.</li>
+<li>View ▸ Panels holds the panel toggles and arrangements, and &quot;Reset panels&quot;.</li>
+<li>The code editor header shows only the code: file, line and column, text size and Insert ▾. Read-only models say &quot;Read only&quot;.</li>
+<li>Settings ▸ Appearance ▸ Code editor: Code colors (Classic or Calm) and how long lines wrap. While stepping, the running node&#x27;s code is marked in blue.</li>
+<li>After a run the results show finished; Step through starts stepping. Trial cards have headed sections, a color key and plain values; Settings can show results as a grid instead.</li>
+<li>The stepping bar reads in plain words: Run Timestep, Timestep 3 of 20, Play, Stop stepping. Badges and value pills stay readable at any zoom, and every model has a Legend.</li>
+<li>Run charts show every output port, use element names, color-blind-safe colors, and can be exported as PNG, SVG or CSV.</li>
+<li>The status bar keeps one height and shows warnings as ⚠ 1; app updates have their own row.</li>
+<li>Run notices show time in tenths of a second, quick runs finish quietly, and Settings ▸ Appearance ▸ Execution notice controls them.</li>
+<li>A node with output labels can show the nearest label (≈ red) for other values; it&#x27;s off unless you turn it on.</li>
+</ul>
+<p>Fixed</p>
+<ul>
+<li>Expanding a circle node, or renaming a port in it, could crash the window on some screens.</li>
+<li>Moving a node on the graph can be undone again, on every model including PsyNeuLink Library models.</li>
+<li>The Results table names each output port; the debugger&#x27;s trial filter counts from 1; a model&#x27;s run line is runnable Python.</li>
+</ul>
+            ]]></description>
+            <pubDate>Sun, 20 Dec 2026 06:18:10 +0000</pubDate>
+            <sparkle:channel>candidates</sparkle:channel>
+            <sparkle:version>0.6.23rc4</sparkle:version>
+            <sparkle:shortVersionString>0.6.23-rc4</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <enclosure url="https://github.com/jonhanke-nam/PsyNeuView-releases/releases/download/v0.6.23-rc4/PsyNeuView-0.6.23-rc4.dmg"
+                       length="74756198"
+                       type="application/octet-stream"
+                       sparkle:edSignature="XwkWSJeXxwKh8JBWO1l1pTCxcdjRodvk3lQHYo5OiNMC66u9qwEQMkYE++7m9PkTmJ5WRyvrXyDGKgxDQoRmDw==" />
+        </item>
+        <item>
             <title>Version 0.6.23-rc3</title>
             <description><![CDATA[
 <p>This release carries PsyNeuView 0.6.30.</p>
