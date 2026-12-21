@@ -9,6 +9,72 @@ message when a version is cut.
 
 Downloads for every version: https://github.com/jonhanke-nam/PsyNeuView-releases/releases
 
+## PsyNeuView 0.6.23
+
+_Released 2026-12-21 · [`v0.6.23`](https://github.com/jonhanke-nam/PsyNeuView-releases/releases/tag/v0.6.23)_
+
+This release carries PsyNeuView 0.6.30.
+
+Running and learning
+- Run, Learn and Run State are now one tab, Execute. Across the top: Run, Learn, the execution mode and Reset.
+- Inputs fold away under the buttons, with a one-line summary such as "5 trials". Open them to choose the trial set and edit the trials.
+- After a run the results show finished, with a Step through button to step it. Trial cards have headed sections, a color key and plain values; Settings can show results as a grid instead.
+- Learn has a keyboard shortcut: ⇧⌘Enter. Run has one too: ⌘Enter, which also works in the code editor.
+- The button you pressed stops what it started: while running, Run becomes Stop run; while learning, Learn becomes Stop learning. ⌘. stops either.
+- Run and Learn wait for each other: while one is going, the other is grayed out and says how to stop it.
+- A notice at the bottom right shows what is running, for how long, how far it has got and its time limit. It shows time in tenths of a second, and quick runs finish quietly.
+- Near the time limit PsyNeuView asks whether to keep going, rather than just stopping.
+- Learn has its own time limit, 10 minutes by default (Settings ▸ General ▸ Running models). It counts the training only, not starting up.
+- Stopping a learning keeps the weights learned so far, and "Go back to the weights before this learning" undoes it.
+- A stopped run can run the rest of its trials, when the model keeps nothing from one trial to the next.
+
+Run charts
+- One chart per output port, named by node and port, in color-blind-safe colors.
+- Plot nodes: chart any logged node, grouped as Inputs, Outputs and Inside the model, including values the model logs itself.
+- Vectors can show as lines or as a heatmap.
+- Answers by trial, for outputs with labels; pick an expected-answer input to see ✓ and ✗ with a count.
+- Learn shows accuracy by epoch, outputs against targets, and your last three trainings next to the current one.
+- Every chart exports as PNG, SVG, CSV or YAML, and node charts can copy the PsyNeuLink code that makes them.
+
+The graph
+- A simpler toolbar: Automatic ▾ | Custom ▾ for the layout, then Show, Nodes, Lines and Colors menus.
+- Automatic still uses show_graph's arrangement by default. PsyNeuView's own layout, Standard, is a choice in the Automatic menu while we keep improving it.
+- Models from the PsyNeuLink Library that ship a layout open on it, the Library layout. Moving a node there makes a custom layout of your own; the shipped one stays.
+- Make your own automatic styles (My styles), and save one with a model.
+- Keep several named custom layouts per model, and rearrange, flip or tidy them. Every change, including each drag, can be undone.
+- Models with loops, such as the Stroop horse race, get their loop's layers in a row of their own, with no arrows drawn over each other.
+- Expanding a node makes room for it, so it no longer covers its neighbours. Folding it puts everything back.
+- The stepping bar reads in plain words: Run Timestep, Timestep 3 of 20, Play, Stop stepping. Badges and value pills stay readable at any zoom, and every model has a Legend.
+- A node with output labels can show the nearest label (≈ red) for other values; it's off unless you turn it on.
+
+The Inspect tab
+- The tabs under the graph are now called Inspect and Execute.
+- The model view has a Components section listing compositions, mechanisms and projections. Scheduling, Learning and Controller fold too. Empty sections start folded.
+
+The code editor
+- The header shows only the code: file, line and column, text size and Insert ▾. Read-only models say "Read only".
+- Settings ▸ Appearance ▸ Code editor: Code colors (Classic or Calm) and how long lines wrap. While stepping, the running node's code is marked in blue.
+- Its fold handle now sits with the graph, so it never meets the tabs panel's edge. Settings ▸ Appearance can keep it in the middle of the window instead.
+
+Smaller changes
+- The ⚙ Settings button is hidden by default to keep the toolbar simple; Settings… is in the PsyNeuView ▾ menu (⌘,). If you used the app before, a note says so and can keep the button.
+- View ▸ Panels holds the panel toggles and arrangements, and "Reset panels".
+- The Components panel starts closed at every launch. Settings can make it start open.
+- The show_graph tab is now a developer setting (Settings ▸ Developer). It stays on if you used it. Developer tabs, menu items and tooltips are marked in purple.
+- The status bar keeps one height and shows warnings as ⚠ 1; app updates have their own row.
+- On a read-only model, hovering a port's name says why it can't be renamed and offers to save a copy.
+- Settings ▸ About shows a candidate's full version and release date, and the commit PsyNeuView was built from.
+- The code editor and the Inspect tab size their text with the same control: smaller, A (back to normal size) and larger.
+- Parameter estimation says which kind of search space your PsyNeuLink accepts, a list or a dictionary, with an example.
+- The Starting window shows long step notes in full. If GitHub briefly refuses the PsyNeuLink download during first setup, setup tries again, and can offer PsyNeuLink's PyPI release instead.
+
+Fixed
+- Expanding a circle node, or renaming a port in it, could crash the window on some screens.
+- Moving a node on the graph can be undone again, on every model including PsyNeuLink Library models, and there's no longer a pause after Undo or Redo.
+- With one toolbar menu open, clicking another menu's button now opens it.
+- "Open the setting" in the show_graph notice keeps the setting in view.
+- The Results table names each output port; the debugger's trial filter counts from 1; a model's run line is runnable Python.
+
 ## PsyNeuView 0.6.22
 
 _Released 2026-12-18 · [`v0.6.22`](https://github.com/jonhanke-nam/PsyNeuView-releases/releases/tag/v0.6.22)_
