@@ -7,6 +7,44 @@
         <language>en</language>
         <!-- New releases are prepended here by scripts/update-appcast.sh -->
         <item>
+            <title>Version 0.6.24-rc1</title>
+            <description><![CDATA[
+<p>This release carries PsyNeuView 0.6.31.</p>
+<p>The graph</p>
+<ul>
+<li>Automatic&#x27;s show_graph arrangement now draws exactly the rows and left-to-right order of PsyNeuLink&#x27;s show_graph, including on the looping Stroop models (bidirectional, horse race, conflict monitoring).</li>
+<li>Models from the PsyNeuLink Library now open in show_graph&#x27;s arrangement. Their Library layout is still one click away under Custom.</li>
+<li>Force and Radial (developer layouts) route lines around compositions they don&#x27;t belong to.</li>
+<li>&quot;Save as this model&#x27;s Library layout…&quot; works in the inline view too.</li>
+<li>Fixed: with Learning shown in a custom layout, a learning diamond could land on top of its Learning Mechanism.</li>
+</ul>
+<p>Running</p>
+<ul>
+<li>Your model&#x27;s own plots: run the whole script and see its matplotlib figures in the Execute tab.</li>
+</ul>
+<p>The window</p>
+<ul>
+<li>Panel handles sit on the divider between two panes, half on each side.</li>
+<li>The code editor&#x27;s fold tab (‹) now sits level with the bar above the Inspect / Execute panel and moves with it when you drag that bar. If you&#x27;d rather keep it in the middle of the window, choose Settings ▸ Appearance ▸ Code editor handle ▸ Middle of the window (if you had already chosen that, it&#x27;s kept).</li>
+<li>The Inspect tab&#x27;s Components list starts at the top, with the text-size control out of its way.</li>
+</ul>
+<p>Smaller changes</p>
+<ul>
+<li>Opening a model no longer sends the previous model&#x27;s composition name.</li>
+<li>Documentation pictures show the Inspect and Execute tabs.</li>
+</ul>
+            ]]></description>
+            <pubDate>Tue, 22 Dec 2026 12:50:38 +0000</pubDate>
+            <sparkle:channel>candidates</sparkle:channel>
+            <sparkle:version>0.6.24rc1</sparkle:version>
+            <sparkle:shortVersionString>0.6.24-rc1</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <enclosure url="https://github.com/jonhanke-nam/PsyNeuView-releases/releases/download/v0.6.24-rc1/PsyNeuView-0.6.24-rc1.dmg"
+                       length="75260866"
+                       type="application/octet-stream"
+                       sparkle:edSignature="HUX8oqkJriFZotGUtF7c415yc1l+Zf+Z6zIWAuj5zTVcpJSv6VGpRBa0daQGcArjLbXHZu1H4gMTxwToDlfuAA==" />
+        </item>
+        <item>
             <title>Version 0.6.23</title>
             <description><![CDATA[
 <p>This release carries PsyNeuView 0.6.30.</p>
